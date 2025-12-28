@@ -14,54 +14,62 @@
     "track" : "Drum1",
     "file" : "4x4",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Sunset"
   }, {
     "track" : "Drum2",
     "file" : "Reqggea2",
     "cue" : "Bar",
     "gate" : "SIXTEENTH",
-    "program" : "BBuddy"
+    "program" : "Pearl"
   }, {
     "track" : "Hats",
     "file" : "Hats1",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Hats"
   }, {
     "track" : "Fills",
     "file" : "Fills1",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "VCO"
   }, {
     "track" : "Bass",
     "file" : "TayoriNiBass",
     "cue" : "Bar",
-    "gate" : "EIGHTH"
+    "gate" : "EIGHTH",
+    "program" : "FeelGood"
   }, {
     "track" : "Taco",
     "file" : "0s",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Drops1"
   }, {
     "track" : "Tk2",
     "file" : "16ths",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Rhodes EP"
   }, {
     "track" : "Fluid",
     "file" : "0s",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Halo Pad"
   }, {
     "track" : "F2",
     "file" : "CRDSKNK",
     "cue" : "Bar",
     "gate" : "SIXTEENTH",
-    "program" : "Palm Muted Guitar"
+    "program" : "Harp"
   }, {
     "track" : "F3",
     "file" : "Synco",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "none"
   } ],
   "scenes" : [ {
     "type" : "BAR",
@@ -83,7 +91,7 @@
       "val" : "play"
     } ],
     "tracks" : [ {
-      "active" : false,
+      "active" : true,
       "cycle" : "AB",
       "launch" : 2,
       "amp" : 0.78999996,
@@ -105,7 +113,7 @@
         "range" : 12
       }
     }, {
-      "active" : false,
+      "active" : true,
       "cycle" : "AB",
       "launch" : 0,
       "amp" : 0.78999996,
@@ -162,13 +170,13 @@
     }, {
       "active" : true,
       "cycle" : "AB",
-      "launch" : 2,
+      "launch" : 4,
       "amp" : 0.58,
       "mode" : null,
       "program" : "Halo Pad",
       "arp" : {
-        "algo" : "ETH",
-        "range" : 24
+        "algo" : "CHRD",
+        "range" : 12
       }
     }, {
       "active" : false,
@@ -176,7 +184,7 @@
       "launch" : 0,
       "amp" : 0.78999996,
       "mode" : null,
-      "program" : "Palm Muted Guitar",
+      "program" : "Harp",
       "arp" : {
         "algo" : "Off",
         "range" : 24
@@ -224,7 +232,7 @@
       "active" : true,
       "cycle" : "AB",
       "launch" : 0,
-      "amp" : 0.78999996,
+      "amp" : 0.89,
       "mode" : null,
       "program" : "Hats",
       "arp" : {
@@ -279,7 +287,7 @@
       "active" : true,
       "cycle" : "AB",
       "launch" : 2,
-      "amp" : 0.48,
+      "amp" : 0.56,
       "mode" : null,
       "program" : "Halo Pad",
       "arp" : {
@@ -292,7 +300,7 @@
       "launch" : 0,
       "amp" : 0.78999996,
       "mode" : null,
-      "program" : "Harp",
+      "program" : "Palm Muted Guitar",
       "arp" : {
         "algo" : "Off",
         "range" : 24
@@ -331,7 +339,7 @@
       "launch" : 4,
       "amp" : 0.58,
       "mode" : null,
-      "program" : null,
+      "program" : "BBuddy",
       "arp" : {
         "algo" : "Off",
         "range" : 12
@@ -395,7 +403,7 @@
       "active" : true,
       "cycle" : "AB",
       "launch" : 2,
-      "amp" : 0.45,
+      "amp" : 0.58,
       "mode" : null,
       "program" : null,
       "arp" : {
@@ -445,7 +453,7 @@
       "active" : true,
       "cycle" : "AB",
       "launch" : 2,
-      "amp" : 0.31,
+      "amp" : 0.48999998,
       "mode" : null,
       "program" : "BBuddy",
       "arp" : {
@@ -453,10 +461,10 @@
         "range" : 12
       }
     }, {
-      "active" : false,
+      "active" : true,
       "cycle" : "AB",
       "launch" : 0,
-      "amp" : 0.58,
+      "amp" : 0.39999998,
       "mode" : null,
       "program" : null,
       "arp" : {
@@ -478,7 +486,7 @@
       "active" : true,
       "cycle" : "AB",
       "launch" : 2,
-      "amp" : 0.16,
+      "amp" : 0.55,
       "mode" : null,
       "program" : null,
       "arp" : {
@@ -556,5 +564,5 @@
     "channel" : "Mains",
     "preset" : "Mains"
   } ],
-  "capture" : [ ]
+  "capture" : [ "Gtr", "Taco" ]
 }
