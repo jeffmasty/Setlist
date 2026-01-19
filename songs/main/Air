@@ -117,7 +117,7 @@
       "active" : true,
       "cycle" : "ALL",
       "launch" : 0,
-      "amp" : 0.37,
+      "amp" : 0.51,
       "mode" : null,
       "program" : "Lead1",
       "arp" : {
@@ -128,7 +128,7 @@
       "active" : true,
       "cycle" : "ALL",
       "launch" : 0,
-      "amp" : 0.44,
+      "amp" : 0.61,
       "mode" : null,
       "program" : "Pads1",
       "arp" : {
@@ -139,7 +139,7 @@
       "active" : true,
       "cycle" : "ALL",
       "launch" : 0,
-      "amp" : 0.39999998,
+      "amp" : 0.5,
       "mode" : null,
       "program" : "Violin",
       "arp" : {
@@ -150,7 +150,7 @@
       "active" : true,
       "cycle" : "ALL",
       "launch" : 0,
-      "amp" : 0.57,
+      "amp" : 0.42,
       "mode" : null,
       "program" : "Viola",
       "arp" : {

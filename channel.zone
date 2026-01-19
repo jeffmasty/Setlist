@@ -1,0 +1,40 @@
+[ {
+  "name" : "GTR",
+  "stereo" : false,
+  "onMixer" : true,
+  "leftPort" : "system:capture_1",
+  "rightPort" : null,
+  "midiPort" : null,
+  "iconName" : "Guitar.png",
+  "lowCutHz" : 83,
+  "highCutHz" : 11652,
+  "engine" : null,
+  "clocked" : false,
+  "preamp" : 0.98936415
+}, {
+  "name" : "Bass",
+  "stereo" : false,
+  "onMixer" : true,
+  "leftPort" : "system:capture_3",
+  "rightPort" : null,
+  "midiPort" : "a2j:CRAVE [48] (playback): CRAVE MIDI 1",
+  "iconName" : "Abacus.png",
+  "lowCutHz" : 83,
+  "highCutHz" : 11652,
+  "engine" : null,
+  "clocked" : true,
+  "preamp" : 1.4119132
+}, {
+  "name" : "MIC",
+  "stereo" : false,
+  "onMixer" : true,
+  "leftPort" : "system:capture_2",
+  "rightPort" : null,
+  "midiPort" : null,
+  "iconName" : "Microphone.png",
+  "lowCutHz" : 83,
+  "highCutHz" : 11652,
+  "engine" : null,
+  "clocked" : false,
+  "preamp" : 1.0707271
+} ]
