@@ -1,56 +1,77 @@
 {
   "timeSig" : "FOURFOUR",
+  "bundle" : null,
   "chordpro" : "Sleepwalk",
   "key" : "C",
   "scale" : "MAJOR",
   "tracks" : [ {
-    "track" : "D1",
+    "track" : "Drum1",
     "file" : "Rock1",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Sunset"
   }, {
-    "track" : "D2",
-    "file" : "Rap1",
+    "track" : "Drum2",
+    "file" : "HipHop",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "808"
   }, {
-    "track" : "H1",
+    "track" : "Hats",
     "file" : "Hats1",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Hats"
   }, {
-    "track" : "H2",
+    "track" : "Fills",
     "file" : "Fills1",
     "cue" : "Hot",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "VCO"
   }, {
-    "track" : "B",
-    "file" : "Sleepwalk",
+    "track" : "Taco",
+    "file" : "AirV1",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Synth Strings 1"
   }, {
     "track" : "TK1",
     "file" : "0s",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Drops1"
   }, {
     "track" : "TK2",
     "file" : "SleepArp",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Tenor Sax"
+  }, {
+    "track" : "Fluid",
+    "file" : "AirV2",
+    "cue" : "Bar",
+    "gate" : "SIXTEENTH",
+    "program" : "Tenor Sax"
   }, {
     "track" : "F1",
     "file" : "SleepString",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "Harp"
   }, {
     "track" : "F2",
     "file" : "CRDSKNK",
     "cue" : "Bar",
-    "gate" : "SIXTEENTH"
+    "gate" : "SIXTEENTH",
+    "program" : "none"
   }, {
     "track" : "F3",
     "file" : "SleepArp",
+    "cue" : "Bar",
+    "gate" : "SIXTEENTH"
+  }, {
+    "track" : "Bass",
+    "file" : "SleepBass",
     "cue" : "Bar",
     "gate" : "SIXTEENTH"
   } ],
@@ -112,12 +133,12 @@
         "range" : 12
       }
     }, {
-      "active" : true,
+      "active" : false,
       "cycle" : "AB",
       "launch" : 0,
       "amp" : 0.78999996,
       "mode" : null,
-      "program" : "FeelGood",
+      "program" : "Synth Strings 1",
       "arp" : {
         "algo" : "Off",
         "range" : 24
@@ -178,7 +199,7 @@
         "range" : 24
       }
     } ],
-    "fx" : [ "Gtr", "Fluid" ]
+    "fx" : [ "Fluid" ]
   }, {
     "type" : "BAR",
     "notes" : "",
@@ -916,17 +937,11 @@
     "fx" : [ "B", "Gtr" ]
   } ],
   "fx" : [ {
-    "channel" : "Gtr",
-    "preset" : "RevComp"
-  }, {
-    "channel" : "Fluid",
-    "preset" : "Strings"
-  }, {
     "channel" : "Drums",
     "preset" : "Drumz"
   }, {
-    "channel" : "Mains",
-    "preset" : "Mains"
+    "channel" : "Fluid",
+    "preset" : "Strings"
   } ],
-  "capture" : [ "Gtr", "Fluid" ]
+  "capture" : [ "Drums", "Taco", "GTR" ]
 }

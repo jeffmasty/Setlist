@@ -1,0 +1,183 @@
+{
+  "kits" : [ {
+    "name" : "[default]",
+    "choke" : true,
+    "gains" : [ {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    }, {
+      "vol" : 1.0,
+      "pan" : 50
+    } ],
+    "env" : [ {
+      "attack" : 5,
+      "decay" : 30,
+      "release" : 0
+    }, {
+      "attack" : 5,
+      "decay" : 14,
+      "release" : 0
+    }, {
+      "attack" : 6,
+      "decay" : 12,
+      "release" : 0
+    }, {
+      "attack" : 18,
+      "decay" : 23,
+      "release" : 0
+    }, {
+      "attack" : 10,
+      "decay" : 23,
+      "release" : 0
+    }, {
+      "attack" : 8,
+      "decay" : 85,
+      "release" : 0
+    }, {
+      "attack" : 20,
+      "decay" : 93,
+      "release" : 0
+    }, {
+      "attack" : 10,
+      "decay" : 21,
+      "release" : 0
+    } ],
+    "synth" : {
+      "common" : {
+        "lowCut" : [ {
+          "hz" : 45.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 180.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 150.0,
+          "reso" : 1.0
+        }, {
+          "hz" : 400.0,
+          "reso" : 0.0
+        }, {
+          "hz" : 2000.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 2100.0,
+          "reso" : 3.0
+        }, {
+          "hz" : 1100.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 180.0,
+          "reso" : 9.0
+        } ],
+        "pitch" : [ {
+          "hz" : 180.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 10000.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 6666.0,
+          "reso" : 1.0
+        }, {
+          "hz" : 6666.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 12500.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 16000.0,
+          "reso" : 6.0
+        }, {
+          "hz" : 16000.0,
+          "reso" : 1.0
+        }, {
+          "hz" : 2000.0,
+          "reso" : 3.0
+        } ],
+        "hiCut" : [ {
+          "hz" : 55.0,
+          "reso" : 0.0
+        }, {
+          "hz" : 391.0,
+          "reso" : 0.0
+        }, {
+          "hz" : 1450.0,
+          "reso" : 0.0
+        }, {
+          "hz" : 2600.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 3278.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 4500.0,
+          "reso" : 9.0
+        }, {
+          "hz" : 3000.0,
+          "reso" : 0.0
+        }, {
+          "hz" : 620.0,
+          "reso" : 0.0
+        } ]
+      },
+      "kick" : {
+        "strike" : 0.65,
+        "bend" : -6,
+        "tone" : 1.0
+      },
+      "snare" : {
+        "colour" : "WHITE",
+        "mix" : 0.45,
+        "rattle" : 0.2
+      },
+      "stick" : {
+        "strike" : 0.3,
+        "bend" : 6,
+        "room" : 10
+      },
+      "clap" : {
+        "shimmer" : 30,
+        "colour" : 0.5,
+        "room" : 10
+      },
+      "chat" : {
+        "shimmer" : 0.5,
+        "wobble" : 0.3,
+        "bright" : 0.7
+      },
+      "ohat" : {
+        "shimmer" : 30,
+        "wobble" : 0.2,
+        "density" : 0.5
+      },
+      "ride" : {
+        "shimmer" : 0.25,
+        "noise" : 0.48,
+        "room" : 10
+      },
+      "bongo" : {
+        "strike" : 0.15,
+        "bend" : -2,
+        "membrane" : "Wood"
+      }
+    }
+  } ]
+}

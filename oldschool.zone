@@ -1,0 +1,65 @@
+{
+  "kits" : [ {
+    "name" : "[default]",
+    "choke" : true,
+    "gains" : [ {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    }, {
+      "vol" : 0.5,
+      "pan" : 50
+    } ],
+    "env" : [ {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    }, {
+      "attack" : 1,
+      "decay" : 100,
+      "release" : 0
+    } ],
+    "synth" : null
+  } ]
+}
