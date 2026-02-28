@@ -1,143 +1,198 @@
 {
   "kits" : [ {
-    "name" : "[default]",
+    "name" : "default",
     "choke" : true,
     "gains" : [ {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.7,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.55,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.55,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 2.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 2.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.35,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     }, {
-      "vol" : 1.0,
-      "pan" : 50
+      "preamp" : 0.35,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
     } ],
     "env" : [ {
-      "attack" : 5,
-      "decay" : 30,
-      "release" : 0
+      "atkMS" : 5,
+      "dkMS" : 30,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 5,
-      "decay" : 14,
-      "release" : 0
+      "atkMS" : 9,
+      "dkMS" : 21,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 6,
-      "decay" : 12,
-      "release" : 0
+      "atkMS" : 8,
+      "dkMS" : 25,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 18,
-      "decay" : 23,
-      "release" : 0
+      "atkMS" : 23,
+      "dkMS" : 205,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 10,
-      "decay" : 23,
-      "release" : 0
+      "atkMS" : 15,
+      "dkMS" : 201,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 8,
-      "decay" : 85,
-      "release" : 0
+      "atkMS" : 15,
+      "dkMS" : 170,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 20,
-      "decay" : 93,
-      "release" : 0
+      "atkMS" : 30,
+      "dkMS" : 185,
+      "relMS" : 0,
+      "sustain" : 0.0
     }, {
-      "attack" : 10,
-      "decay" : 21,
-      "release" : 0
+      "atkMS" : 15,
+      "dkMS" : 204,
+      "relMS" : 0,
+      "sustain" : 0.0
+    } ],
+    "lowCut" : [ {
+      "hz" : 45.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 150.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 180.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 400.0,
+      "reso" : 0.0
+    }, {
+      "hz" : 2000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 2100.0,
+      "reso" : 3.0
+    }, {
+      "hz" : 1100.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 180.0,
+      "reso" : 9.0
+    } ],
+    "body" : [ {
+      "hz" : 55.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 1450.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 391.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 2600.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3278.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 4500.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3000.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 602.33154,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    } ],
+    "hiCut" : [ {
+      "hz" : 180.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 6666.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 10000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 6666.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 12500.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 16000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 16000.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 642.33673,
+      "reso" : 3.0
+    } ],
+    "pitch" : [ {
+      "tracking" : false,
+      "fundamental" : 55.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 1450.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 391.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 2600.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 3278.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 4500.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 3000.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 296.91833
     } ],
     "synth" : {
-      "common" : {
-        "lowCut" : [ {
-          "hz" : 45.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 180.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 150.0,
-          "reso" : 1.0
-        }, {
-          "hz" : 400.0,
-          "reso" : 0.0
-        }, {
-          "hz" : 2000.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 2100.0,
-          "reso" : 3.0
-        }, {
-          "hz" : 1100.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 180.0,
-          "reso" : 9.0
-        } ],
-        "pitch" : [ {
-          "hz" : 180.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 10000.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 6666.0,
-          "reso" : 1.0
-        }, {
-          "hz" : 6666.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 12500.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 16000.0,
-          "reso" : 6.0
-        }, {
-          "hz" : 16000.0,
-          "reso" : 1.0
-        }, {
-          "hz" : 2000.0,
-          "reso" : 3.0
-        } ],
-        "hiCut" : [ {
-          "hz" : 55.0,
-          "reso" : 0.0
-        }, {
-          "hz" : 391.0,
-          "reso" : 0.0
-        }, {
-          "hz" : 1450.0,
-          "reso" : 0.0
-        }, {
-          "hz" : 2600.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 3278.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 4500.0,
-          "reso" : 9.0
-        }, {
-          "hz" : 3000.0,
-          "reso" : 0.0
-        }, {
-          "hz" : 620.0,
-          "reso" : 0.0
-        } ]
-      },
       "kick" : {
         "strike" : 0.65,
         "bend" : -6,
@@ -149,14 +204,14 @@
         "rattle" : 0.2
       },
       "stick" : {
-        "strike" : 0.3,
+        "strike" : 0.33,
         "bend" : 6,
         "room" : 10
       },
       "clap" : {
         "shimmer" : 30,
         "colour" : 0.5,
-        "room" : 10
+        "room" : 100
       },
       "chat" : {
         "shimmer" : 0.5,
@@ -174,10 +229,1133 @@
         "room" : 10
       },
       "bongo" : {
-        "strike" : 0.15,
+        "strike" : 0.58,
         "bend" : -2,
         "membrane" : "Wood"
       }
+    },
+    "fm" : null,
+    "pluck" : null
+  }, {
+    "name" : "NoiseKit",
+    "choke" : true,
+    "gains" : [ {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.25,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    } ],
+    "env" : [ {
+      "atkMS" : 5,
+      "dkMS" : 30,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 9,
+      "dkMS" : 21,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 8,
+      "dkMS" : 25,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 23,
+      "dkMS" : 205,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 15,
+      "dkMS" : 201,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 15,
+      "dkMS" : 169,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 30,
+      "dkMS" : 639,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 15,
+      "dkMS" : 204,
+      "relMS" : 0,
+      "sustain" : 0.0
+    } ],
+    "lowCut" : [ {
+      "hz" : 45.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 150.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 180.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 400.0,
+      "reso" : 0.0
+    }, {
+      "hz" : 2000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 2100.0,
+      "reso" : 3.0
+    }, {
+      "hz" : 1100.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 180.0,
+      "reso" : 9.0
+    } ],
+    "body" : [ {
+      "hz" : 55.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 500.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 391.0,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 2600.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3278.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 4421.576,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3006.1748,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 296.91833,
+      "dB" : 0.0,
+      "bandwidth" : 0.5
+    } ],
+    "hiCut" : [ {
+      "hz" : 180.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 6666.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 10000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 6666.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 12500.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 16000.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 16000.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 2000.0,
+      "reso" : 3.0
+    } ],
+    "pitch" : [ {
+      "tracking" : false,
+      "fundamental" : 55.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 500.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 391.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 2600.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 3278.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 4434.922
+    }, {
+      "tracking" : false,
+      "fundamental" : 2959.9553
+    }, {
+      "tracking" : false,
+      "fundamental" : 293.66476
+    } ],
+    "synth" : {
+      "kick" : {
+        "strike" : 0.65,
+        "bend" : -6,
+        "tone" : 1.0
+      },
+      "snare" : {
+        "colour" : "WHITE",
+        "mix" : 0.45,
+        "rattle" : 0.19999999
+      },
+      "stick" : {
+        "strike" : 0.33,
+        "bend" : 6,
+        "room" : 0
+      },
+      "clap" : {
+        "shimmer" : 30,
+        "colour" : 0.5,
+        "room" : 0
+      },
+      "chat" : {
+        "shimmer" : 0.3,
+        "wobble" : 0.5,
+        "bright" : 0.7
+      },
+      "ohat" : {
+        "shimmer" : 30,
+        "wobble" : 0.19999999,
+        "density" : 0.4785992
+      },
+      "ride" : {
+        "shimmer" : 0.25,
+        "noise" : 0.48,
+        "room" : 0
+      },
+      "bongo" : {
+        "strike" : 0.58,
+        "bend" : -2,
+        "membrane" : "Wood"
+      }
+    },
+    "fm" : null,
+    "pluck" : null
+  }, {
+    "name" : "FMKit",
+    "choke" : true,
+    "gains" : [ {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 0.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    } ],
+    "env" : [ {
+      "atkMS" : 1,
+      "dkMS" : 90,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 1,
+      "dkMS" : 100,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 1,
+      "dkMS" : 90,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 2,
+      "dkMS" : 1024,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 22,
+      "dkMS" : 200,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 4,
+      "dkMS" : 1024,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 12,
+      "dkMS" : 1024,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 8,
+      "dkMS" : 142,
+      "relMS" : 0,
+      "sustain" : 0.0
+    } ],
+    "lowCut" : [ {
+      "hz" : 25.0,
+      "reso" : 9.0
+    }, {
+      "hz" : 113.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 35.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 685.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 945.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 530.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 1390.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 128.70166,
+      "reso" : 6.4800005
+    } ],
+    "body" : [ {
+      "hz" : 338.0,
+      "dB" : -9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 779.0,
+      "dB" : 12.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 440.0,
+      "dB" : 1.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 6503.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 779.0,
+      "dB" : -3.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 2324.0,
+      "dB" : 6.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 1917.0,
+      "dB" : 3.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 215.27882,
+      "dB" : 5.76,
+      "bandwidth" : 0.5
+    } ],
+    "hiCut" : [ {
+      "hz" : 550.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 5719.0,
+      "reso" : 12.0
+    }, {
+      "hz" : 440.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 9565.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 4422.0,
+      "reso" : 12.0
+    }, {
+      "hz" : 8411.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 2819.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 830.7519,
+      "reso" : 5.7599998
+    } ],
+    "pitch" : [ {
+      "tracking" : false,
+      "fundamental" : 30.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 92.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 40.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 493.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 1046.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 329.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 1479.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 220.0
+    } ],
+    "synth" : null,
+    "fm" : {
+      "oscillators" : [ {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 3 ], [ ], [ ], [ 3 ] ],
+          "scaleFor" : [ [ 1.0 ], [ ], [ ], [ 1.0 ] ],
+          "feedbackFlags" : [ [ true ], [ ], [ ], [ true ] ]
+        },
+        "operators" : [ {
+          "level" : 0.95,
+          "fb" : 0.2,
+          "ratio" : 0.78515077,
+          "env" : {
+            "atkMS" : 1,
+            "dkMS" : 120,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.85,
+          "fb" : 0.01,
+          "ratio" : 4.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 60,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.6,
+          "fb" : 0.0,
+          "ratio" : 1.4142135,
+          "env" : {
+            "atkMS" : 2,
+            "dkMS" : 88,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.4,
+          "fb" : 0.85,
+          "ratio" : 0.8655366,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 8,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 1, 2, 3 ], [ ], [ ], [ ] ],
+          "scaleFor" : [ [ 1.0, 1.0, 1.0 ], [ ], [ ], [ ] ],
+          "feedbackFlags" : null
+        },
+        "operators" : [ {
+          "level" : 1.0,
+          "fb" : 0.0,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 12,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.3,
+          "fb" : 0.0,
+          "ratio" : 9.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 20,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.2,
+          "fb" : 0.0,
+          "ratio" : 12.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 10,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.1,
+          "fb" : 0.0,
+          "ratio" : 3.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 30,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 1 ], [ 2 ], [ 3 ], [ 3 ] ],
+          "scaleFor" : [ [ 1.0 ], [ 1.0 ], [ 1.0 ], [ 1.0 ] ],
+          "feedbackFlags" : [ [ false ], [ false ], [ false ], [ true ] ]
+        },
+        "operators" : [ {
+          "level" : 0.98,
+          "fb" : 0.47,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 1,
+            "dkMS" : 180,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.33,
+          "fb" : 0.38,
+          "ratio" : 9.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 20,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.1,
+          "fb" : 0.57,
+          "ratio" : 12.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 60,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.75,
+          "fb" : 0.21,
+          "ratio" : 3.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 100,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 2 ], [ 3 ], [ ], [ ] ],
+          "scaleFor" : [ [ 1.0 ], [ 1.0 ], [ ], [ ] ],
+          "feedbackFlags" : null
+        },
+        "operators" : [ {
+          "level" : 0.75,
+          "fb" : 0.2,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 20,
+            "dkMS" : 500,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.45,
+          "fb" : 0.25,
+          "ratio" : 1.4142135,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 800,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "TRI"
+        }, {
+          "level" : 0.34,
+          "fb" : 0.0,
+          "ratio" : 9.0,
+          "env" : {
+            "atkMS" : 10,
+            "dkMS" : 400,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "TRI"
+        }, {
+          "level" : 0.34,
+          "fb" : 0.01,
+          "ratio" : 12.562412,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 200,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ ], [ ], [ ], [ ] ],
+          "scaleFor" : [ [ ], [ ], [ ], [ ] ],
+          "feedbackFlags" : null
+        },
+        "operators" : [ {
+          "level" : 0.54,
+          "fb" : 0.2,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 1,
+            "dkMS" : 120,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.44,
+          "fb" : 0.01,
+          "ratio" : 9.0,
+          "env" : {
+            "atkMS" : 5,
+            "dkMS" : 80,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.4,
+          "fb" : 0.01,
+          "ratio" : 4.0,
+          "env" : {
+            "atkMS" : 20,
+            "dkMS" : 200,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.25,
+          "fb" : 0.0,
+          "ratio" : 13.0,
+          "env" : {
+            "atkMS" : 1,
+            "dkMS" : 50,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 1 ], [ 2 ], [ 3 ], [ 0 ] ],
+          "scaleFor" : [ [ 1.0 ], [ 1.0 ], [ 1.0 ], [ 1.0 ] ],
+          "feedbackFlags" : [ [ false ], [ false ], [ false ], [ true ] ]
+        },
+        "operators" : [ {
+          "level" : 0.66,
+          "fb" : 0.12,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 500,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.52,
+          "fb" : 0.46,
+          "ratio" : 6.0,
+          "env" : {
+            "atkMS" : 20,
+            "dkMS" : 478,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.26,
+          "fb" : 0.1,
+          "ratio" : 20.413921,
+          "env" : {
+            "atkMS" : 18,
+            "dkMS" : 460,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.42,
+          "fb" : 0.12,
+          "ratio" : 10.0,
+          "env" : {
+            "atkMS" : 35,
+            "dkMS" : 450,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 1, 2, 3 ], [ ], [ ], [ ] ],
+          "scaleFor" : [ [ 1.0, 1.0, 1.0 ], [ ], [ ], [ ] ],
+          "feedbackFlags" : null
+        },
+        "operators" : [ {
+          "level" : 0.6,
+          "fb" : 0.1,
+          "ratio" : 1.0,
+          "env" : {
+            "atkMS" : 2,
+            "dkMS" : 600,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.35,
+          "fb" : 0.0,
+          "ratio" : 7.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 150,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.3,
+          "fb" : 0.05,
+          "ratio" : 3.0,
+          "env" : {
+            "atkMS" : 15,
+            "dkMS" : 320,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.35,
+          "fb" : 0.0,
+          "ratio" : 1.7310731,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 120,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      }, {
+        "algorithm" : {
+          "evalOrder" : [ 3, 2, 1, 0 ],
+          "modulatorsFor" : [ [ 1 ], [ ], [ ], [ ] ],
+          "scaleFor" : [ [ 1.0 ], [ ], [ ], [ ] ],
+          "feedbackFlags" : null
+        },
+        "operators" : [ {
+          "level" : 0.9,
+          "fb" : 0.0,
+          "ratio" : 0.70710677,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 160,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.7,
+          "fb" : 0.0,
+          "ratio" : 2.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 80,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        }, {
+          "level" : 0.45,
+          "fb" : 0.0,
+          "ratio" : 3.4621463,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 60,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SAW"
+        }, {
+          "level" : 0.25,
+          "fb" : 0.0,
+          "ratio" : 5.0,
+          "env" : {
+            "atkMS" : 0,
+            "dkMS" : 40,
+            "relMS" : 0,
+            "sustain" : 0.0
+          },
+          "shape" : "SIN"
+        } ]
+      } ]
+    },
+    "pluck" : null
+  }, {
+    "name" : "PluckKit",
+    "choke" : true,
+    "gains" : [ {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    }, {
+      "preamp" : 1.5,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    } ],
+    "env" : [ {
+      "atkMS" : 1,
+      "dkMS" : 256,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 1,
+      "dkMS" : 111,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 1,
+      "dkMS" : 70,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 2,
+      "dkMS" : 95,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 6,
+      "dkMS" : 100,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 1,
+      "dkMS" : 204,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 73,
+      "dkMS" : 1024,
+      "relMS" : 0,
+      "sustain" : 0.0
+    }, {
+      "atkMS" : 7,
+      "dkMS" : 140,
+      "relMS" : 0,
+      "sustain" : 0.0
+    } ],
+    "lowCut" : [ {
+      "hz" : 32.0,
+      "reso" : 4.5
+    }, {
+      "hz" : 137.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 230.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 360.0,
+      "reso" : 1.0
+    }, {
+      "hz" : 730.0,
+      "reso" : 2.0
+    }, {
+      "hz" : 1200.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 498.0,
+      "reso" : 0.0
+    }, {
+      "hz" : 177.0,
+      "reso" : 1.0
+    } ],
+    "body" : [ {
+      "hz" : 202.0,
+      "dB" : -6.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 215.0,
+      "dB" : 9.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 316.0,
+      "dB" : 3.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 1580.0,
+      "dB" : 15.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3206.0,
+      "dB" : 3.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 3887.9692,
+      "dB" : 1.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 2479.0,
+      "dB" : -6.0,
+      "bandwidth" : 0.5
+    }, {
+      "hz" : 178.0,
+      "dB" : 6.0,
+      "bandwidth" : 0.5
+    } ],
+    "hiCut" : [ {
+      "hz" : 420.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 1482.0,
+      "reso" : 3.0
+    }, {
+      "hz" : 8411.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 6935.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 3646.0,
+      "reso" : 3.0
+    }, {
+      "hz" : 10000.0,
+      "reso" : 3.0
+    }, {
+      "hz" : 3419.0,
+      "reso" : 6.0
+    }, {
+      "hz" : 1390.0,
+      "reso" : 0.5
+    } ],
+    "pitch" : [ {
+      "tracking" : false,
+      "fundamental" : 36.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 174.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 415.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 391.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 739.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 391.99542
+    }, {
+      "tracking" : false,
+      "fundamental" : 523.0
+    }, {
+      "tracking" : false,
+      "fundamental" : 246.0
+    } ],
+    "synth" : null,
+    "fm" : null,
+    "pluck" : {
+      "plucks" : [ {
+        "burst" : 14.999999,
+        "amp" : 1.2,
+        "tap" : 70.0,
+        "feedback" : 0.85,
+        "bright" : 0.67,
+        "room" : 10,
+        "combs" : 0.6,
+        "colour" : "BROWN"
+      }, {
+        "burst" : 10.999999,
+        "amp" : 1.0,
+        "tap" : 220.0,
+        "feedback" : 0.98,
+        "bright" : 0.15,
+        "room" : 47,
+        "combs" : 0.8,
+        "colour" : "VELVET"
+      }, {
+        "burst" : 29.999998,
+        "amp" : 1.1,
+        "tap" : 880.0,
+        "feedback" : 0.98,
+        "bright" : 0.47,
+        "room" : 28,
+        "combs" : 0.07,
+        "colour" : "WHITE"
+      }, {
+        "burst" : 26.999998,
+        "amp" : 1.0,
+        "tap" : 880.0,
+        "feedback" : 0.95,
+        "bright" : 0.22,
+        "room" : 90,
+        "combs" : 0.77,
+        "colour" : "VELVET"
+      }, {
+        "burst" : 7.9999995,
+        "amp" : 0.8,
+        "tap" : 1500.0,
+        "feedback" : 0.91,
+        "bright" : 0.6,
+        "room" : 50,
+        "combs" : 0.35,
+        "colour" : "GREY"
+      }, {
+        "burst" : 25.937498,
+        "amp" : 1.0,
+        "tap" : 3947.5994,
+        "feedback" : 0.89994967,
+        "bright" : 0.7,
+        "room" : 60,
+        "combs" : 0.74759996,
+        "colour" : "WHITE"
+      }, {
+        "burst" : 11.999999,
+        "amp" : 0.23,
+        "tap" : 1046.0,
+        "feedback" : 0.99,
+        "bright" : 0.6,
+        "room" : 73,
+        "combs" : 0.73,
+        "colour" : "GREY"
+      }, {
+        "burst" : 19.999998,
+        "amp" : 0.95,
+        "tap" : 440.0,
+        "feedback" : 0.99,
+        "bright" : 0.5,
+        "room" : 22,
+        "combs" : 0.78,
+        "colour" : "BROWN"
+      } ]
     }
   } ]
 }
