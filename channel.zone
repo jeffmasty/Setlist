@@ -4,11 +4,11 @@
   "onMixer" : true,
   "leftPort" : "system:capture_3",
   "rightPort" : null,
-  "midiPort" : "a2j:CRAVE [36] (playback): CRAVE MIDI 1",
+  "midiPort" : "a2j:CRAVE [48] (playback): CRAVE MIDI 1",
   "iconName" : "Abacus.png",
   "lowCutHz" : 83,
   "highCutHz" : 11652,
-  "engine" : null,
+  "engine" : "JackMidi",
   "clocked" : true,
   "preamp" : 1.4119132
 }, {

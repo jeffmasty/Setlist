@@ -1,768 +1,5269 @@
--Yamaha Grand Piano-0
-[Envelope]5/98/1/170
-[Filter]12000.0/1.2/50.0/0.5/
-[Dco-0]SQR/0.6/0.997
-[Dco-1]SIN/0.25/0.998
-[Dco-2]SIN/0.15/1.002
--Bright Yamaha Grand-1
-[Envelope]3/98/2/290
-[Filter]14339.514/0.9/50.033333/0.5/
-[Dco-0]SQR/0.55/1.0
-[Dco-1]SQR/0.3/0.998
-[Dco-2]SIN/0.2/1.002
--Electric Piano-2
-[Envelope]5/60/88/300
-[Filter]4500.0/2.0/100.0/1.0/
-[Dco-0]SQR/0.7/0.999
-[Dco-1]TRI/0.4/1.005
-[Dco-2]SIN/0.3/0.995
--Honky Tonk-3
-[Envelope]3/98/2/200
-[Filter]6012.323/2.5/200.92761/2.0/
-[Dco-0]SQR/0.65/1.002
-[Dco-1]TRI/0.35/1.01
-[Dco-2]SIN/0.25/0.99
--Rhodes EP-4
-[Envelope]8/90/50/1200
-[Filter]3843.3362/3.0/130.62163/1.5/
-[Dco-0]SQR/0.75/0.998
-[Dco-1]SIN/0.35/0.75
-[Dco-2]TRI/0.28/1.003
--Legend EP 2-5
-[Envelope]6/98/27/290
-[Filter]3514.5852/2.8/145.59515/1.8/
-[Dco-0]SQR/0.72/1.001
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.32/0.997
--Harpsichord-6
-[Envelope]2/30/65/150
-[Filter]8000.0/1.0/60.0/0.8/
-[Dco-0]SQR/0.8/0.997
-[Dco-1]SQR/0.25/1.01
-[Dco-2]SIN/0.2/0.99
--Clavinet-7
-[Envelope]2/70/8/420
-[Filter]7214.8403/1.5/130.62163/1.0/
-[Dco-0]SQR/0.85/1.002
-[Dco-1]TRI/0.3/1.005
-[Dco-2]SAW/0.22/0.995
--Celesta-8
-[Envelope]4/100/80/400
-[Filter]10000.0/1.0/40.0/0.6/
-[Dco-0]SIN/0.7/0.998
-[Dco-1]SIN/0.3/1.002
-[Dco-2]SIN/0.2/0.998
--Glockenspiel-9
-[Envelope]3/150/55/500
-[Filter]12000.0/0.6/30.0/0.4/
-[Dco-0]SIN/0.65/1.001
-[Dco-1]SIN/0.25/1.008
-[Dco-2]SIN/0.15/0.992
--Music Box-10
-[Envelope]2/200/50/600
-[Filter]9000.0/0.9/25.0/0.3/
-[Dco-0]SIN/0.6/0.999
-[Dco-1]SIN/0.28/1.005
-[Dco-2]SIN/0.18/0.995
--Vibraphone-11
-[Envelope]8/80/80/600
-[Filter]6000.0/1.2/200.0/6.0/
-[Dco-0]SIN/0.68/1.002
-[Dco-1]SIN/0.32/1.003
-[Dco-2]TRI/0.22/0.998
--Marimba-12
-[Envelope]3/100/72/400
-[Filter]5000.0/1.5/180.0/4.0/
-[Dco-0]TRI/0.7/0.998
-[Dco-1]SIN/0.3/1.002
-[Dco-2]SIN/0.2/0.998
--Xylophone-13
-[Envelope]4/150/62/350
-[Filter]8500.0/0.8/90.0/1.0/
-[Dco-0]SIN/0.72/1.001
-[Dco-1]SIN/0.26/1.01
-[Dco-2]SIN/0.16/0.99
--Tubular Bells-14
-[Envelope]3/300/55/1200
-[Filter]14000.0/0.7/120.0/1.2/
-[Dco-0]SIN/0.68/0.997
-[Dco-1]SIN/0.24/1.004
-[Dco-2]SIN/0.12/0.996
--Dulcimer-15
-[Envelope]4/150/68/500
-[Filter]7000.0/1.8/80.0/1.0/
-[Dco-0]SIN/0.65/1.001
-[Dco-1]TRI/0.28/1.002
-[Dco-2]SIN/0.22/0.998
--DrawbarOrgan-16
-[Envelope]10/20/90/150
-[Filter]3000.0/4.0/30.0/0.9/
-[Dco-0]SQR/0.75/0.998
-[Dco-1]TRI/0.45/1.005
-[Dco-2]SAW/0.35/0.995
--Percussive Organ-17
-[Envelope]2/25/61/120
-[Filter]4751.37/3.5/50.033333/1.0/
-[Dco-0]SQR/0.78/1.002
-[Dco-1]TRI/0.42/1.003
-[Dco-2]SAW/0.32/0.997
--Rock Organ-18
-[Envelope]5/30/90/180
-[Filter]2500.0/5.0/60.0/2.0/
-[Dco-0]SAW/0.8/0.997
-[Dco-1]SQR/0.48/1.006
-[Dco-2]TRI/0.38/0.994
--Church Organ-19
-[Envelope]20/40/95/400
-[Filter]5000.0/6.0/20.0/0.5/
-[Dco-0]TRI/0.72/1.002
-[Dco-1]SQR/0.52/1.004
-[Dco-2]SAW/0.4/0.996
--Reed Organ-20
-[Envelope]8/30/88/220
-[Filter]4200.0/2.2/60.0/1.0/
-[Dco-0]SQR/0.7/0.999
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SAW/0.28/0.998
--Accordian-21
-[Envelope]10/50/85/320
-[Filter]3000.0/2.5/40.0/0.8/
-[Dco-0]TRI/0.65/1.001
-[Dco-1]SQR/0.35/1.005
-[Dco-2]SAW/0.3/0.995
--Harmonica-22
-[Envelope]5/30/80/180
-[Filter]4000.0/1.8/70.0/1.0/
-[Dco-0]SQR/0.68/0.997
-[Dco-1]TRI/0.32/1.003
-[Dco-2]SIN/0.25/0.997
--Bandoneon-23
-[Envelope]6/40/78/300
-[Filter]3600.0/2.1/80.0/1.2/
-[Dco-0]TRI/0.62/1.002
-[Dco-1]SQR/0.38/1.002
-[Dco-2]SIN/0.28/0.998
--Nylon String Guitar-24
-[Envelope]5/400/75/2000
-[Filter]6000.0/1.8/300.0/8.0/
-[Dco-0]TRI/0.55/0.998
-[Dco-1]SAW/0.32/1.004
-[Dco-2]SIN/0.28/0.996
--Steel String Guitar-25
-[Envelope]4/300/72/1500
-[Filter]7000.0/2.0/250.0/6.0/
-[Dco-0]SAW/0.6/1.002
-[Dco-1]TRI/0.35/1.002
-[Dco-2]SIN/0.3/0.998
--Jazz Guitar-26
-[Envelope]15/200/85/800
-[Filter]8000.0/1.5/200.0/3.0/
-[Dco-0]SAW/0.58/0.997
-[Dco-1]TRI/0.36/1.003
-[Dco-2]SIN/0.32/0.997
--Clean Guitar-27
-[Envelope]8/150/80/600
-[Filter]9000.0/1.0/150.0/2.0/
-[Dco-0]SIN/0.52/1.001
-[Dco-1]TRI/0.38/1.005
-[Dco-2]SAW/0.3/0.995
--Palm Muted Guitar-28
-[Envelope]4/20/60/120
-[Filter]4500.0/3.0/150.0/5.0/
-[Dco-0]TRI/0.7/0.999
-[Dco-1]SQR/0.48/1.008
-[Dco-2]SAW/0.25/0.992
--Overdrive Guitar-29
-[Envelope]3/30/70/180
-[Filter]3000.0/6.0/80.0/2.0/
-[Dco-0]SAW/0.82/1.002
-[Dco-1]SQR/0.55/1.006
-[Dco-2]TRI/0.35/0.994
--Distortion Guitar-30
-[Envelope]3/20/65/150
-[Filter]2800.0/7.0/100.0/3.0/
-[Dco-0]SAW/0.85/0.998
-[Dco-1]SQR/0.6/1.01
-[Dco-2]TRI/0.4/0.99
--Guitar Harmonics-31
-[Envelope]5/200/55/500
-[Filter]12000.0/0.8/60.0/1.0/
-[Dco-0]SIN/0.55/1.001
-[Dco-1]SIN/0.24/1.012
-[Dco-2]SIN/0.18/0.988
--Acoustic Bass-32
-[Envelope]8/200/70/1500
-[Filter]2000.0/2.5/100.0/4.0/
-[Dco-0]TRI/0.75/0.998
-[Dco-1]SAW/0.4/1.002
-[Dco-2]SIN/0.3/0.998
--Fingered Bass-33
-[Envelope]4/80/68/600
-[Filter]1200.0/3.0/80.0/3.0/
-[Dco-0]SQR/0.78/1.001
-[Dco-1]TRI/0.36/1.003
-[Dco-2]SIN/0.28/0.997
--Picked Bass-34
-[Envelope]3/50/62/400
-[Filter]1500.0/4.0/60.0/2.0/
-[Dco-0]SQR/0.82/0.999
-[Dco-1]TRI/0.35/1.005
-[Dco-2]SIN/0.25/0.995
--Fretless Bass-35
-[Envelope]10/200/75/900
-[Filter]1800.0/2.0/90.0/2.5/
-[Dco-0]SAW/0.72/1.002
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.32/0.998
--Slap Bass-36
-[Envelope]2/10/55/100
-[Filter]2262.2988/6.0/51.639317/4.0/
-[Dco-0]SQR/0.85/0.997
-[Dco-1]SAW/0.45/2.0
-[Dco-2]TRI/0.3/0.5
--Pop Bass-37
-[Envelope]3/40/70/300
-[Filter]1500.0/3.0/80.0/2.0/
-[Dco-0]SQR/0.8/1.001
-[Dco-1]TRI/0.4/1.002
-[Dco-2]SIN/0.28/0.998
--Synth Bass 1-38
-[Envelope]3/10/60/150
-[Filter]1200.0/6.0/40.0/3.0/
-[Dco-0]SAW/0.85/0.999
-[Dco-1]SQR/0.5/1.01
-[Dco-2]SIN/0.25/0.99
--Synth Bass 2-39
-[Envelope]3/15/65/180
-[Filter]1800.0/5.0/50.0/3.5/
-[Dco-0]SAW/0.82/1.002
-[Dco-1]SQR/0.48/1.005
-[Dco-2]SIN/0.28/0.995
--Violin-40
-[Envelope]40/400/90/1500
-[Filter]6000.0/1.2/50.0/0.8/
-[Dco-0]SAW/0.6/0.998
-[Dco-1]TRI/0.35/1.002
-[Dco-2]SIN/0.28/0.998
--Viola-41
-[Envelope]45/380/88/1400
-[Filter]5000.0/1.4/60.0/0.9/
-[Dco-0]TRI/0.58/1.001
-[Dco-1]SAW/0.38/1.003
-[Dco-2]SIN/0.3/0.997
--Cello-42
-[Envelope]50/450/92/1800
-[Filter]4500.0/1.6/40.0/0.7/
-[Dco-0]TRI/0.65/0.999
-[Dco-1]SAW/0.4/1.001
-[Dco-2]SIN/0.32/0.999
--Contrabass-43
-[Envelope]60/550/88/2200
-[Filter]3000.0/2.5/30.0/1.2/
-[Dco-0]TRI/0.7/1.002
-[Dco-1]SAW/0.45/1.002
-[Dco-2]SIN/0.35/0.998
--Tremolo-44
-[Envelope]10/30/70/300
-[Filter]8000.0/1.0/120.0/2.0/
-[Dco-0]SQR/0.5/0.998
-[Dco-1]SQR/0.3/1.008
-[Dco-2]SQR/0.25/0.992
--Pizzicato Section-45
-[Envelope]2/56/1/230
-[Filter]5150.349/0.8/105.39801/3.0/
-[Dco-0]SQR/0.55/1.001
-[Dco-1]TRI/0.32/1.004
-[Dco-2]SIN/0.28/0.996
--Harp-46
-[Envelope]3/250/75/800
-[Filter]9000.0/1.0/50.0/0.6/
-[Dco-0]SIN/0.6/0.997
-[Dco-1]SIN/0.32/0.998
-[Dco-2]SIN/0.25/1.001
--Timpani-47
-[Envelope]1/50/40/800
-[Filter]200.0/10.0/10.0/1.0/
-[Dco-0]TRI/0.7/0.999
-[Dco-1]RND/0.4/1.005
-[Dco-2]SIN/0.3/0.995
--Strings-48
-[Envelope]30/200/90/1200
-[Filter]5000.0/1.2/60.0/1.0/
-[Dco-0]SAW/0.6/1.001
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.3/0.998
--Slow Strings-49
-[Envelope]60/400/95/2000
-[Filter]6000.0/0.9/30.0/0.6/
-[Dco-0]SAW/0.55/0.998
-[Dco-1]TRI/0.35/1.001
-[Dco-2]SIN/0.28/0.999
--Synth Strings 1-50
-[Envelope]15/150/90/1200
-[Filter]8000.0/2.0/40.0/1.0/
-[Dco-0]SAW/0.7/1.002
-[Dco-1]TRI/0.4/1.003
-[Dco-2]SIN/0.32/0.997
--Synth Strings 2-51
-[Envelope]20/180/88/1000
-[Filter]9000.0/1.8/30.0/0.8/
-[Dco-0]SAW/0.68/0.998
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.3/0.998
--Ahh Choir-52
-[Envelope]40/200/90/1500
-[Filter]4000.0/1.5/50.0/1.2/
-[Dco-0]SQR/0.5/1.001
-[Dco-1]TRI/0.35/1.002
-[Dco-2]SIN/0.3/0.998
--Ohh Voices-53
-[Envelope]50/250/92/1800
-[Filter]3500.0/1.6/40.0/1.0/
-[Dco-0]SQR/0.48/0.998
-[Dco-1]TRI/0.32/1.003
-[Dco-2]SIN/0.28/0.997
--Synth Voice-54
-[Envelope]8/60/85/450
-[Filter]2500.0/3.0/80.0/2.0/
-[Dco-0]SQR/0.55/1.001
-[Dco-1]TRI/0.38/1.005
-[Dco-2]SAW/0.3/0.995
--Orchestra Hit-55
-[Envelope]2/10/60/300
-[Filter]10000.0/0.9/60.0/1.0/
-[Dco-0]SQR/0.75/0.998
-[Dco-1]SQR/0.35/1.008
-[Dco-2]TRI/0.28/0.992
--Trumpet-56
-[Envelope]8/80/85/500
-[Filter]3056.8174/2.2/61.496277/1.0/
-[Dco-0]SQR/0.8/1.0
-[Dco-1]TRI/0.35/1.005
-[Dco-2]SIN/0.28/0.998
--Trombone-57
-[Envelope]12/120/88/700
-[Filter]2800.0/2.5/70.0/1.2/
-[Dco-0]SQR/0.82/0.999
-[Dco-1]TRI/0.38/1.003
-[Dco-2]SIN/0.3/0.997
--Tuba-58
-[Envelope]15/150/80/1000
-[Filter]2000.0/3.0/80.0/2.0/
-[Dco-0]TRI/0.85/1.002
-[Dco-1]SAW/0.45/1.002
-[Dco-2]SIN/0.35/0.998
--Muted Trumpet-59
-[Envelope]5/40/78/250
-[Filter]2500.0/3.5/100.0/3.0/
-[Dco-0]SQR/0.68/0.998
-[Dco-1]TRI/0.32/1.004
-[Dco-2]SIN/0.25/0.996
--French Horns-60
-[Envelope]30/180/90/1200
-[Filter]4000.0/1.8/60.0/1.0/
-[Dco-0]SQR/0.7/1.001
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.3/0.998
--Brass Section-61
-[Envelope]15/120/88/900
-[Filter]3500.0/2.0/70.0/1.5/
-[Dco-0]SQR/0.75/0.999
-[Dco-1]TRI/0.4/1.003
-[Dco-2]SIN/0.32/0.997
--Synth Brass 1-62
-[Envelope]4/60/90/600
-[Filter]2200.0/5.0/120.0/4.0/
-[Dco-0]SAW/0.85/1.002
-[Dco-1]SQR/0.5/1.006
-[Dco-2]TRI/0.35/0.994
--Synth Brass 2-63
-[Envelope]8/80/88/800
-[Filter]3000.0/4.5/100.0/3.5/
-[Dco-0]SAW/0.82/0.998
-[Dco-1]SQR/0.48/1.005
-[Dco-2]TRI/0.32/0.995
--Soprano Sax-64
-[Envelope]10/100/86/700
-[Filter]3200.0/2.2/80.0/1.2/
-[Dco-0]SQR/0.7/1.001
-[Dco-1]TRI/0.35/1.003
-[Dco-2]SIN/0.28/0.997
--Alto Sax-65
-[Envelope]12/120/88/800
-[Filter]3000.0/2.5/90.0/1.3/
-[Dco-0]SQR/0.72/0.999
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.3/0.998
--Tenor Sax-66
-[Envelope]15/140/90/900
-[Filter]2800.0/2.8/100.0/1.4/
-[Dco-0]SQR/0.75/1.002
-[Dco-1]TRI/0.4/1.003
-[Dco-2]SIN/0.32/0.997
--Baritone Sax-67
-[Envelope]20/160/90/1100
-[Filter]2500.0/3.2/110.0/1.6/
-[Dco-0]SQR/0.78/0.998
-[Dco-1]TRI/0.42/1.002
-[Dco-2]SIN/0.35/0.998
--Oboe-68
-[Envelope]12/150/86/1000
-[Filter]4000.0/1.6/50.0/0.9/
-[Dco-0]SQR/0.6/1.001
-[Dco-1]TRI/0.3/1.004
-[Dco-2]SIN/0.25/0.996
--English Horn-69
-[Envelope]15/180/88/1200
-[Filter]3800.0/1.7/45.0/0.8/
-[Dco-0]SQR/0.62/0.999
-[Dco-1]TRI/0.32/1.003
-[Dco-2]SIN/0.27/0.997
--Bassoon-70
-[Envelope]30/250/85/1500
-[Filter]2000.0/2.5/60.0/1.5/
-[Dco-0]TRI/0.68/1.002
-[Dco-1]SAW/0.38/1.002
-[Dco-2]SIN/0.3/0.998
--Clarinet-71
-[Envelope]12/140/86/900
-[Filter]3500.0/1.9/70.0/1.1/
-[Dco-0]SQR/0.65/0.998
-[Dco-1]TRI/0.32/1.002
-[Dco-2]SIN/0.28/0.998
--Piccolo-72
-[Envelope]2/60/75/300
-[Filter]12000.0/0.8/30.0/0.4/
-[Dco-0]SIN/0.5/1.001
-[Dco-1]SIN/0.24/1.006
-[Dco-2]SIN/0.18/0.994
--Flute-73
-[Envelope]8/120/85/700
-[Filter]9000.0/1.0/40.0/0.5/
-[Dco-0]SIN/0.6/0.999
-[Dco-1]SIN/0.28/1.002
-[Dco-2]SIN/0.22/0.998
--Recorder-74
-[Envelope]5/100/78/500
-[Filter]8000.0/1.2/60.0/0.7/
-[Dco-0]SIN/0.52/1.002
-[Dco-1]SIN/0.25/1.003
-[Dco-2]SIN/0.2/0.997
--Pan Flute-75
-[Envelope]15/150/82/800
-[Filter]7000.0/1.5/70.0/0.9/
-[Dco-0]TRI/0.6/0.998
-[Dco-1]SIN/0.3/1.002
-[Dco-2]SIN/0.24/0.998
--Bottle Chiff-76
-[Envelope]3/100/65/500
-[Filter]10000.0/0.7/80.0/0.6/
-[Dco-0]RND/0.5/1.001
-[Dco-1]SIN/0.25/1.005
-[Dco-2]SIN/0.18/0.995
--Shakuhachi-77
-[Envelope]30/200/85/1200
-[Filter]6012.323/1.3/50.033333/0.7/
-[Dco-0]SIN/0.9/1.001
-[Dco-1]RND/0.16/1.002
-[Dco-2]TRI/0.22/0.998
--Whistle-78
-[Envelope]4/85/98/400
-[Filter]12439.579/0.9/50.033333/0.5/
-[Dco-0]SIN/0.61/0.998
-[Dco-1]SIN/0.65999997/1.006
-[Dco-2]RND/0.049999997/0.994
--Ocarina-79
-[Envelope]8/120/78/600
-[Filter]9000.0/1.0/50.0/0.6/
-[Dco-0]SIN/0.52/1.002
-[Dco-1]SIN/0.25/1.003
-[Dco-2]SIN/0.2/0.997
--Square Lead-80
-[Envelope]2/20/80/300
-[Filter]6012.323/3.0/105.39801/4.0/
-[Dco-0]SQR/1.0/0.997
-[Dco-1]SQR/0.16/1.5
-[Dco-2]SQR/0.11/2.0
--Saw Wave-81
-[Envelope]2/15/97/350
-[Filter]7214.8403/3.5/130.62163/5.0/
-[Dco-0]SAW/1.0/1.003
-[Dco-1]SAW/0.69/1.005
-[Dco-2]TRI/0.31/0.99
--Calliope Lead-82
-[Envelope]3/60/75/400
-[Filter]10065.216/1.8/85.923096/1.5/
-[Dco-0]SQR/0.65/0.998
-[Dco-1]TRI/0.38/1.005
-[Dco-2]SQR/0.3/0.995
--Chiffer Lead-83
-[Envelope]4/50/78/350
-[Filter]9000.0/1.6/90.0/1.2/
-[Dco-0]SQR/0.68/1.002
-[Dco-1]TRI/0.36/1.003
-[Dco-2]SQR/0.28/0.997
--Charang-84
-[Envelope]8/80/80/500
-[Filter]6000.0/2.0/100.0/2.5/
-[Dco-0]SQR/0.7/0.999
-[Dco-1]SAW/0.4/1.004
-[Dco-2]TRI/0.32/0.996
--Solo Vox-85
-[Envelope]10/100/85/600
-[Filter]4948.243/3.0/94.9837/1.0/
-[Dco-0]SQR/0.74/1.001
-[Dco-1]TRI/0.13/1.003
-[Dco-2]SIN/0.94/0.997
--Fifth Sawtooth Wave-86
-[Envelope]2/12/78/300
-[Filter]8005.937/4.0/130.62163/5.0/
-[Dco-0]SAW/1.0/1.001
-[Dco-1]SAW/0.45/1.5
-[Dco-2]SAW/0.71/1.005
--Bass & Lead-87
-[Envelope]4/60/80/500
-[Filter]2000.0/5.0/80.0/4.0/
-[Dco-0]SAW/0.75/0.998
-[Dco-1]SAW/0.5/1.006
-[Dco-2]SQR/0.38/0.994
--Fantasia-88
-[Envelope]40/300/90/1500
-[Filter]10065.216/1.0/50.033333/0.6/
-[Dco-0]SIN/0.84/1.002
-[Dco-1]SIN/0.55/1.005
-[Dco-2]SIN/0.28/0.5
--Warm Pad-89
-[Envelope]73/250/66/250
-[Filter]5000.0/1.5/30.0/0.6/
-[Dco-0]SAW/0.6/0.999
-[Dco-1]SAW/0.59999996/1.001
-[Dco-2]SIN/0.65999997/0.999
--Polysynth-90
-[Envelope]15/150/90/1200
-[Filter]7000.0/2.0/40.0/1.2/
-[Dco-0]SAW/0.7/1.002
-[Dco-1]TRI/0.4/1.003
-[Dco-2]SQR/0.32/0.997
--Space Voice-91
-[Envelope]30/250/88/1500
-[Filter]6716.7373/1.6/50.033333/0.5/
-[Dco-0]SQR/0.5/1.02
-[Dco-1]RND/0.34/1.004
-[Dco-2]SAW/0.24/1.0
--Bowed Glass-92
-[Envelope]40/300/85/1800
-[Filter]9000.0/1.0/25.0/0.6/
-[Dco-0]SIN/0.55/1.001
-[Dco-1]SIN/0.3/1.002
-[Dco-2]TRI/0.25/0.998
--Metal Pad-93
-[Envelope]15/150/80/1200
-[Filter]12000.0/0.9/50.0/0.8/
-[Dco-0]SAW/0.7/0.998
-[Dco-1]SQR/0.4/1.008
-[Dco-2]TRI/0.32/0.992
--Halo Pad-94
-[Envelope]50/280/92/1600
-[Filter]8000.0/1.2/30.0/0.6/
-[Dco-0]SQR/0.6/1.002
-[Dco-1]TRI/0.38/1.002
-[Dco-2]SIN/0.32/0.998
--Sweep Pad-95
-[Envelope]30/200/90/1400
-[Filter]10000.0/1.8/60.0/2.0/
-[Dco-0]SAW/0.65/0.997
-[Dco-1]SAW/0.4/1.003
-[Dco-2]TRI/0.3/0.997
--Ice Rain-96
-[Envelope]8/300/65/1200
-[Filter]14000.0/0.8/10.0/0.3/
-[Dco-0]RND/0.5/1.002
-[Dco-1]SIN/0.28/1.005
-[Dco-2]SIN/0.22/0.995
--Soundtrack-97
-[Envelope]40/250/75/1400
-[Filter]6000.0/1.4/20.0/0.6/
-[Dco-0]SAW/0.6/0.998
-[Dco-1]TRI/0.35/1.002
-[Dco-2]SIN/0.3/0.998
--Crystal-98
-[Envelope]15/250/78/1400
-[Filter]12000.0/0.9/30.0/0.5/
-[Dco-0]SIN/0.55/1.001
-[Dco-1]SIN/0.28/1.004
-[Dco-2]SIN/0.22/0.996
--Atmosphere-99
-[Envelope]80/400/95/2500
-[Filter]4000.0/1.0/10.0/0.4/
-[Dco-0]SAW/0.6/0.999
-[Dco-1]SAW/0.35/1.002
-[Dco-2]SIN/0.3/0.998
--Brightness-100
-[Envelope]1/30/85/400
-[Filter]12000.0/0.7/30.0/0.5/
-[Dco-0]SQR/0.7/1.002
-[Dco-1]SQR/0.4/1.006
-[Dco-2]TRI/0.3/0.994
--Goblin-101
-[Envelope]3/50/70/600
-[Filter]9000.0/1.6/80.0/1.5/
-[Dco-0]RND/0.6/0.997
-[Dco-1]SQR/0.32/1.008
-[Dco-2]TRI/0.25/0.992
--Echo Drops-102
-[Envelope]30/200/75/1400
-[Filter]8000.0/1.0/10.0/0.4/
-[Dco-0]SIN/0.55/1.001
-[Dco-1]SIN/0.28/1.004
-[Dco-2]SIN/0.22/0.996
--Star Theme-103
-[Envelope]15/140/80/900
-[Filter]9000.0/1.2/30.0/0.6/
-[Dco-0]SQR/0.6/0.998
-[Dco-1]SIN/0.32/1.002
-[Dco-2]SIN/0.28/0.998
--Sitar-104
-[Envelope]20/180/75/1000
-[Filter]5000.0/2.5/200.0/6.0/
-[Dco-0]RND/0.45/1.002
-[Dco-1]SQR/0.28/1.005
-[Dco-2]TRI/0.22/0.995
--Banjo-105
-[Envelope]8/100/65/500
-[Filter]7000.0/1.8/150.0/3.0/
-[Dco-0]SQR/0.6/0.998
-[Dco-1]TRI/0.32/1.004
-[Dco-2]SIN/0.25/0.996
--Shamisen-106
-[Envelope]4/80/68/400
-[Filter]8000.0/1.5/120.0/2.0/
-[Dco-0]SQR/0.55/1.001
-[Dco-1]TRI/0.3/1.003
-[Dco-2]SIN/0.24/0.997
--Koto-107
-[Envelope]3/100/75/500
-[Filter]9000.0/1.3/100.0/1.5/
-[Dco-0]SQR/0.58/0.999
-[Dco-1]TRI/0.32/1.002
-[Dco-2]SIN/0.26/0.998
--Kalimba-108
-[Envelope]3/120/65/600
-[Filter]10000.0/0.9/80.0/0.8/
-[Dco-0]SIN/0.5/1.002
-[Dco-1]SIN/0.24/1.005
-[Dco-2]SIN/0.2/0.995
--BagPipe-109
-[Envelope]15/250/90/1200
-[Filter]3000.0/2.0/60.0/1.0/
-[Dco-0]SQR/0.65/0.998
-[Dco-1]TRI/0.35/1.002
-[Dco-2]SIN/0.28/0.998
--Fiddle-110
-[Envelope]20/200/85/1000
-[Filter]5000.0/1.6/50.0/0.9/
-[Dco-0]SQR/0.6/1.001
-[Dco-1]TRI/0.32/1.003
-[Dco-2]SIN/0.28/0.997
--Shenai-111
-[Envelope]15/180/82/900
-[Filter]6000.0/1.4/40.0/0.8/
-[Dco-0]SQR/0.58/0.999
-[Dco-1]TRI/0.3/1.002
-[Dco-2]SIN/0.26/0.998
--Tinker Bell-112
-[Envelope]4/300/55/1200
-[Filter]14000.0/0.7/10.0/0.3/
-[Dco-0]RND/0.45/1.001
-[Dco-1]SIN/0.2/1.008
-[Dco-2]SIN/0.15/0.992
--Agogo-113
-[Envelope]4/20/65/350
-[Filter]9000.0/1.5/120.0/3.0/
-[Dco-0]RND/0.7/0.998
-[Dco-1]RND/0.4/1.006
-[Dco-2]TRI/0.3/0.994
--Steel Drums-114
-[Envelope]3/120/72/500
-[Filter]8000.0/1.0/80.0/1.0/
-[Dco-0]SIN/0.6/1.001
-[Dco-1]SIN/0.32/0.998
-[Dco-2]TRI/0.28/1.001
--Woodblock-115
-[Envelope]1/8/45/150
-[Filter]12000.0/0.6/200.0/4.0/
-[Dco-0]RND/0.8/0.997
-[Dco-1]RND/0.5/1.008
-[Dco-2]SQR/0.35/0.992
--Taiko Drum-116
-[Envelope]1/15/55/1000
-[Filter]300.0/10.0/10.0/1.0/
-[Dco-0]RND/0.85/1.002
-[Dco-1]RND/0.55/1.005
-[Dco-2]TRI/0.4/0.995
--Melodic Tom-117
-[Envelope]2/60/62/500
-[Filter]800.0/8.0/50.0/2.0/
-[Dco-0]RND/0.7/0.998
-[Dco-1]TRI/0.42/1.003
-[Dco-2]SIN/0.32/0.997
--Synth Drum-118
-[Envelope]1/30/60/300
-[Filter]2000.0/6.0/80.0/3.0/
-[Dco-0]RND/0.75/1.001
-[Dco-1]RND/0.48/1.006
-[Dco-2]SQR/0.35/0.994
--Reverse Cymbal-119
-[Envelope]120/600/0/1500
-[Filter]12000.0/0.5/10.0/0.2/
-[Dco-0]RND/0.5/0.999
-[Dco-1]RND/0.3/1.005
-[Dco-2]RND/0.2/0.995
--Fret Noise-120
-[Envelope]3/8/25/100
-[Filter]12000.0/0.7/200.0/5.0/
-[Dco-0]RND/0.4/1.001
-[Dco-1]RND/0.25/1.008
-[Dco-2]RND/0.18/0.992
--Breath Noise-121
-[Envelope]3/15/35/300
-[Filter]5000.0/1.0/400.0/6.0/
-[Dco-0]RND/0.45/0.998
-[Dco-1]RND/0.3/1.004
-[Dco-2]RND/0.22/0.996
--Sea Shore-122
-[Envelope]60/400/65/1500
-[Filter]14000.0/0.6/10.0/0.3/
-[Dco-0]RND/0.55/1.002
-[Dco-1]RND/0.35/1.005
-[Dco-2]RND/0.25/0.995
--Bird Tweet-123
-[Envelope]3/50/55/200
-[Filter]12000.0/0.7/20.0/0.4/
-[Dco-0]RND/0.5/0.998
-[Dco-1]SIN/0.25/1.006
-[Dco-2]SIN/0.18/0.994
--Telephone-124
-[Envelope]6/50/65/350
-[Filter]2500.0/5.0/200.0/6.0/
-[Dco-0]SQR/0.6/1.002
-[Dco-1]SQR/0.4/1.008
-[Dco-2]TRI/0.3/0.992
--Helicopter-125
-[Envelope]3/10/45/500
-[Filter]12000.0/0.8/10.0/0.3/
-[Dco-0]RND/0.85/0.999
-[Dco-1]RND/0.6/1.01
-[Dco-2]RND/0.45/0.99
--Applause-126
-[Envelope]3/150/25/1200
-[Filter]10000.0/0.7/10.0/0.4/
-[Dco-0]RND/0.7/1.001
-[Dco-1]RND/0.5/1.005
-[Dco-2]RND/0.4/0.995
--Gunshot-127
-[Envelope]1/10/80/500
-[Filter]12000.0/0.6/10.0/0.3
-[Dco-0]RND/0.8/0.998
-[Dco-1]RND/0.5/1.008
-[Dco-2]RND/0.3/0.992
+[ {
+  "name" : "Yamaha Grand Piano",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 246,
+      "sustain" : 0.22,
+      "relMS" : 171
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 11600.702,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.06
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.04
+  }, {
+    "shape" : "SIN",
+    "level" : 0.14,
+    "coarse" : 0,
+    "fine" : 0.02
+  } ]
+}, {
+  "name" : "Bright Yamaha Grand",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 98,
+      "sustain" : 0.02,
+      "relMS" : 290
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 14339.514,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.0
+  }, {
+    "shape" : "SQR",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : 0.035
+  } ]
+}, {
+  "name" : "Electric Piano",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 60,
+      "sustain" : 0.88,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4500.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Honky Tonk",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 98,
+      "sustain" : 0.02,
+      "relMS" : 200
+    },
+    "low" : {
+      "hz" : 200.92761,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 6012.323,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Rhodes EP",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 90,
+      "sustain" : 0.5,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 130.62163,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 3843.3362,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.35,
+    "coarse" : -5,
+    "fine" : 0.02
+  }, {
+    "shape" : "TRI",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.052
+  } ]
+}, {
+  "name" : "Legend EP 2",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 24,
+      "dkMS" : 98,
+      "sustain" : 0.26999998,
+      "relMS" : 290
+    },
+    "low" : {
+      "hz" : 145.59515,
+      "reso" : 1.8
+    },
+    "hi" : {
+      "hz" : 3514.5852,
+      "reso" : 2.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.72,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Harpsichord",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 30,
+      "sustain" : 0.65,
+      "relMS" : 150
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.8,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Clavinet",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 70,
+      "sustain" : 0.08,
+      "relMS" : 420
+    },
+    "low" : {
+      "hz" : 130.62163,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 7214.8403,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SAW",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Celesta",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 100,
+      "sustain" : 0.79999995,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Glockenspiel",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 150,
+      "sustain" : 0.55,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "SIN",
+    "level" : 0.15,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Music Box",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 200,
+      "sustain" : 0.5,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 25.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Vibraphone",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 80,
+      "sustain" : 0.79999995,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 6.0
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "TRI",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Marimba",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 100,
+      "sustain" : 0.71999997,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 180.0,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Xylophone",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 150,
+      "sustain" : 0.62,
+      "relMS" : 350
+    },
+    "low" : {
+      "hz" : 90.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 8500.0,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.72,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.26,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "SIN",
+    "level" : 0.16,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Tubular Bells",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 300,
+      "sustain" : 0.55,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 120.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 14000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.12,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Dulcimer",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 150,
+      "sustain" : 0.68,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 7000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "DrawbarOrgan",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 20,
+      "sustain" : 0.9,
+      "relMS" : 150
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.9
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 4.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SAW",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Percussive Organ",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 25,
+      "sustain" : 0.61,
+      "relMS" : 120
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4751.37,
+      "reso" : 3.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.78,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.42,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SAW",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Rock Organ",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 30,
+      "sustain" : 0.9,
+      "relMS" : 180
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 2500.0,
+      "reso" : 5.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.8,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Church Organ",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 80,
+      "dkMS" : 41,
+      "sustain" : 0.95,
+      "relMS" : 399
+    },
+    "low" : {
+      "hz" : 20.0,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 5718.547,
+      "reso" : 6.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.71999997,
+    "coarse" : 0,
+    "fine" : -0.19999999
+  }, {
+    "shape" : "SQR",
+    "level" : 0.52,
+    "coarse" : 0,
+    "fine" : 0.12
+  }, {
+    "shape" : "SAW",
+    "level" : 0.39,
+    "coarse" : 7,
+    "fine" : -0.08
+  } ]
+}, {
+  "name" : "Reed Organ",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 30,
+      "sustain" : 0.88,
+      "relMS" : 220
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4200.0,
+      "reso" : 2.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Accordian",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 50,
+      "sustain" : 0.84999996,
+      "relMS" : 320
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SQR",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SAW",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Harmonica",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 30,
+      "sustain" : 0.79999995,
+      "relMS" : 180
+    },
+    "low" : {
+      "hz" : 70.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Bandoneon",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 24,
+      "dkMS" : 40,
+      "sustain" : 0.78,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 3600.0,
+      "reso" : 2.1
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.62,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Nylon String Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 400,
+      "sustain" : 0.75,
+      "relMS" : 2000
+    },
+    "low" : {
+      "hz" : 300.0,
+      "reso" : 8.0
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Steel String Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 300,
+      "sustain" : 0.71999997,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 250.0,
+      "reso" : 6.0
+    },
+    "hi" : {
+      "hz" : 7000.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Jazz Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 200,
+      "sustain" : 0.84999996,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "TRI",
+    "level" : 0.36,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Clean Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 150,
+      "sustain" : 0.79999995,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 150.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.52,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SAW",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Palm Muted Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 20,
+      "sustain" : 0.59999996,
+      "relMS" : 120
+    },
+    "low" : {
+      "hz" : 150.0,
+      "reso" : 5.0
+    },
+    "hi" : {
+      "hz" : 4500.0,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SQR",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "SAW",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Overdrive Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 30,
+      "sustain" : 0.7,
+      "relMS" : 180
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 6.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.82,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Distortion Guitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 20,
+      "sustain" : 0.65,
+      "relMS" : 150
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 2800.0,
+      "reso" : 7.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Guitar Harmonics",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 200,
+      "sustain" : 0.55,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : 0.207
+  }, {
+    "shape" : "SIN",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.209
+  } ]
+}, {
+  "name" : "Acoustic Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 200,
+      "sustain" : 0.7,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 2000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Fingered Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 80,
+      "sustain" : 0.68,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 1200.0,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.78,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.36,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Picked Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 50,
+      "sustain" : 0.62,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 1500.0,
+      "reso" : 4.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.82,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Fretless Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 200,
+      "sustain" : 0.75,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 90.0,
+      "reso" : 2.5
+    },
+    "hi" : {
+      "hz" : 1800.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.72,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Slap Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 10,
+      "sustain" : 0.55,
+      "relMS" : 100
+    },
+    "low" : {
+      "hz" : 51.639317,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 2262.2988,
+      "reso" : 6.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SAW",
+    "level" : 0.45,
+    "coarse" : 12,
+    "fine" : 0.0
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : -12,
+    "fine" : 0.0
+  } ]
+}, {
+  "name" : "Pop Bass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 40,
+      "sustain" : 0.7,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 1500.0,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.8,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Synth Bass 1",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 10,
+      "sustain" : 0.59999996,
+      "relMS" : 150
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 1200.0,
+      "reso" : 6.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SQR",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Synth Bass 2",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 15,
+      "sustain" : 0.65,
+      "relMS" : 180
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 3.5
+    },
+    "hi" : {
+      "hz" : 1800.0,
+      "reso" : 5.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.82,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Violin",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 160,
+      "dkMS" : 400,
+      "sustain" : 0.9,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Viola",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 180,
+      "dkMS" : 380,
+      "sustain" : 0.88,
+      "relMS" : 1400
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 0.9
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.4
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Cello",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 200,
+      "dkMS" : 450,
+      "sustain" : 0.91999996,
+      "relMS" : 1800
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 0.7
+    },
+    "hi" : {
+      "hz" : 4500.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.017
+  } ]
+}, {
+  "name" : "Contrabass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 240,
+      "dkMS" : 550,
+      "sustain" : 0.88,
+      "relMS" : 2200
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Tremolo",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 30,
+      "sustain" : 0.7,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 120.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "SQR",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Pizzicato Section",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 56,
+      "sustain" : 0.01,
+      "relMS" : 230
+    },
+    "low" : {
+      "hz" : 105.39801,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 5150.349,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Harp",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 250,
+      "sustain" : 0.75,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.017
+  } ]
+}, {
+  "name" : "Timpani",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 4,
+      "dkMS" : 50,
+      "sustain" : 0.39999998,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 200.0,
+      "reso" : 10.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Strings",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 200,
+      "sustain" : 0.9,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Slow Strings",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 240,
+      "dkMS" : 400,
+      "sustain" : 0.95,
+      "relMS" : 2000
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.017
+  } ]
+}, {
+  "name" : "Synth Strings 1",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 150,
+      "sustain" : 0.9,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Synth Strings 2",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 80,
+      "dkMS" : 180,
+      "sustain" : 0.88,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Ahh Choir",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 160,
+      "dkMS" : 200,
+      "sustain" : 0.9,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 4000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Ohh Voices",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 200,
+      "dkMS" : 250,
+      "sustain" : 0.91999996,
+      "relMS" : 1800
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 3500.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Synth Voice",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 60,
+      "sustain" : 0.84999996,
+      "relMS" : 450
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 2500.0,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SAW",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Orchestra Hit",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 10,
+      "sustain" : 0.59999996,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "TRI",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Trumpet",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 80,
+      "sustain" : 0.84999996,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 61.496277,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 3056.8174,
+      "reso" : 2.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.8,
+    "coarse" : 0,
+    "fine" : 0.0
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Trombone",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 48,
+      "dkMS" : 120,
+      "sustain" : 0.88,
+      "relMS" : 700
+    },
+    "low" : {
+      "hz" : 70.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 2800.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.82,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Tuba",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 150,
+      "sustain" : 0.79999995,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 2000.0,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Muted Trumpet",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 40,
+      "sustain" : 0.78,
+      "relMS" : 250
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 2500.0,
+      "reso" : 3.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "French Horns",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 180,
+      "sustain" : 0.9,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Brass Section",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 120,
+      "sustain" : 0.88,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 70.0,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 3500.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Synth Brass 1",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 60,
+      "sustain" : 0.9,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 120.0,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 2200.0,
+      "reso" : 5.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Synth Brass 2",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 80,
+      "sustain" : 0.88,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 3.5
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 4.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.82,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Soprano Sax",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 100,
+      "sustain" : 0.85999995,
+      "relMS" : 700
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 3200.0,
+      "reso" : 2.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Alto Sax",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 48,
+      "dkMS" : 120,
+      "sustain" : 0.88,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 90.0,
+      "reso" : 1.3
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.72,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Tenor Sax",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 140,
+      "sustain" : 0.9,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 1.4
+    },
+    "hi" : {
+      "hz" : 2800.0,
+      "reso" : 2.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Baritone Sax",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 80,
+      "dkMS" : 160,
+      "sustain" : 0.9,
+      "relMS" : 1100
+    },
+    "low" : {
+      "hz" : 110.0,
+      "reso" : 1.6
+    },
+    "hi" : {
+      "hz" : 2500.0,
+      "reso" : 3.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.78,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.42,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Oboe",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 48,
+      "dkMS" : 150,
+      "sustain" : 0.85999995,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.9
+    },
+    "hi" : {
+      "hz" : 4000.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "English Horn",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 180,
+      "sustain" : 0.88,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 45.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 3800.0,
+      "reso" : 1.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.62,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.27,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Bassoon",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 250,
+      "sustain" : 0.84999996,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 2000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Clarinet",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 48,
+      "dkMS" : 140,
+      "sustain" : 0.85999995,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 70.0,
+      "reso" : 1.1
+    },
+    "hi" : {
+      "hz" : 3500.0,
+      "reso" : 1.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Piccolo",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 60,
+      "sustain" : 0.75,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "SIN",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Flute",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 120,
+      "sustain" : 0.84999996,
+      "relMS" : 700
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Recorder",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 20,
+      "dkMS" : 100,
+      "sustain" : 0.78,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 0.7
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.52,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Pan Flute",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 150,
+      "sustain" : 0.82,
+      "relMS" : 800
+    },
+    "low" : {
+      "hz" : 70.0,
+      "reso" : 0.9
+    },
+    "hi" : {
+      "hz" : 7000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "TRI",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Bottle Chiff",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 100,
+      "sustain" : 0.65,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Shakuhachi",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 200,
+      "sustain" : 0.84999996,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 0.7
+    },
+    "hi" : {
+      "hz" : 6012.323,
+      "reso" : 1.3
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.9,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.16,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Whistle",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 85,
+      "sustain" : 0.97999996,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 12439.579,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.61,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.65999997,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "RND",
+    "level" : 0.049999997,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Ocarina",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 120,
+      "sustain" : 0.78,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.52,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Square Lead",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 20,
+      "sustain" : 0.79999995,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 105.39801,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 6012.323,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 1.0,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.16,
+    "coarse" : 7,
+    "fine" : 0.0
+  }, {
+    "shape" : "SQR",
+    "level" : 0.11,
+    "coarse" : 12,
+    "fine" : 0.0
+  } ]
+}, {
+  "name" : "Saw Wave",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 276,
+      "sustain" : 0.90999997,
+      "relMS" : 297
+    },
+    "low" : {
+      "hz" : 130.62163,
+      "reso" : 5.0
+    },
+    "hi" : {
+      "hz" : 7395.955,
+      "reso" : 3.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.26,
+    "coarse" : 0,
+    "fine" : -0.28
+  }, {
+    "shape" : "SAW",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.14
+  }, {
+    "shape" : "SAW",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.08
+  }, {
+    "shape" : "SAW",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : 0.0
+  }, {
+    "shape" : "SAW",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : 0.099999994
+  }, {
+    "shape" : "SAW",
+    "level" : 0.19,
+    "coarse" : 0,
+    "fine" : 0.14
+  }, {
+    "shape" : "SIN",
+    "level" : 0.16,
+    "coarse" : 0,
+    "fine" : 0.19999999
+  } ]
+}, {
+  "name" : "Calliope Lead",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 60,
+      "sustain" : 0.75,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 85.923096,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 10065.216,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SQR",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Chiffer Lead",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 50,
+      "sustain" : 0.78,
+      "relMS" : 350
+    },
+    "low" : {
+      "hz" : 90.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.68,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.36,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Charang",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 80,
+      "sustain" : 0.79999995,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 2.5
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Solo Vox",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 40,
+      "dkMS" : 100,
+      "sustain" : 0.84999996,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 94.9837,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 4948.243,
+      "reso" : 3.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.74,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.13,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.94,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Fifth Sawtooth Wave",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 12,
+      "sustain" : 0.78,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 130.62163,
+      "reso" : 5.0
+    },
+    "hi" : {
+      "hz" : 8005.937,
+      "reso" : 4.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 1.0,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.45,
+    "coarse" : 7,
+    "fine" : 0.0
+  }, {
+    "shape" : "SAW",
+    "level" : 0.71,
+    "coarse" : 0,
+    "fine" : 0.086
+  } ]
+}, {
+  "name" : "Bass & Lead",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 60,
+      "sustain" : 0.79999995,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 2000.0,
+      "reso" : 5.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SAW",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "SQR",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Fantasia",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 160,
+      "dkMS" : 300,
+      "sustain" : 0.9,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 10065.216,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.84,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : -12,
+    "fine" : 0.0
+  } ]
+}, {
+  "name" : "Warm Pad",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 292,
+      "dkMS" : 250,
+      "sustain" : 0.65999997,
+      "relMS" : 250
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.59999996,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.65999997,
+    "coarse" : 0,
+    "fine" : -0.017
+  } ]
+}, {
+  "name" : "Polysynth",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 150,
+      "sustain" : 0.9,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 1.2
+    },
+    "hi" : {
+      "hz" : 7000.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Space Voice",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 250,
+      "sustain" : 0.88,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 50.033333,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 6716.7373,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.343
+  }, {
+    "shape" : "RND",
+    "level" : 0.34,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SAW",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : 0.0
+  } ]
+}, {
+  "name" : "Bowed Glass",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 160,
+      "dkMS" : 300,
+      "sustain" : 0.84999996,
+      "relMS" : 1800
+    },
+    "low" : {
+      "hz" : 25.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Metal Pad",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 150,
+      "sustain" : 0.79999995,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Halo Pad",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 200,
+      "dkMS" : 280,
+      "sustain" : 0.91999996,
+      "relMS" : 1600
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.38,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Sweep Pad",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 200,
+      "sustain" : 0.9,
+      "relMS" : 1400
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SAW",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Ice Rain",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 32,
+      "dkMS" : 300,
+      "sustain" : 0.65,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 14000.0,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Soundtrack",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 160,
+      "dkMS" : 250,
+      "sustain" : 0.75,
+      "relMS" : 1400
+    },
+    "low" : {
+      "hz" : 20.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 1.4
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Crystal",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 250,
+      "sustain" : 0.78,
+      "relMS" : 1400
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Atmosphere",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 320,
+      "dkMS" : 400,
+      "sustain" : 0.95,
+      "relMS" : 2500
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 4000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SAW",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "SAW",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Brightness",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 4,
+      "dkMS" : 30,
+      "sustain" : 0.84999996,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.5
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Goblin",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 50,
+      "sustain" : 0.7,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "SQR",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "TRI",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Echo Drops",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 120,
+      "dkMS" : 200,
+      "sustain" : 0.75,
+      "relMS" : 1400
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Star Theme",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 140,
+      "sustain" : 0.79999995,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 30.0,
+      "reso" : 0.6
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.2
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.04
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.02
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.04
+  } ]
+}, {
+  "name" : "Sitar",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 80,
+      "dkMS" : 180,
+      "sustain" : 0.75,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 6.0
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 2.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "TRI",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Banjo",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 6,
+      "dkMS" : 102,
+      "sustain" : 0.19,
+      "relMS" : 358
+    },
+    "low" : {
+      "hz" : 150.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 6935.3296,
+      "reso" : 1.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Shamisen",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 80,
+      "sustain" : 0.68,
+      "relMS" : 400
+    },
+    "low" : {
+      "hz" : 120.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Koto",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 100,
+      "sustain" : 0.75,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 100.0,
+      "reso" : 1.5
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.3
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.26,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Kalimba",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 120,
+      "sustain" : 0.65,
+      "relMS" : 600
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 0.9
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.24,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "SIN",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "BagPipe",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 250,
+      "sustain" : 0.9,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 60.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 3000.0,
+      "reso" : 2.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.65,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Fiddle",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 80,
+      "dkMS" : 200,
+      "sustain" : 0.84999996,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 0.9
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Shenai",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 60,
+      "dkMS" : 180,
+      "sustain" : 0.82,
+      "relMS" : 900
+    },
+    "low" : {
+      "hz" : 40.0,
+      "reso" : 0.8
+    },
+    "hi" : {
+      "hz" : 6000.0,
+      "reso" : 1.4
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.26,
+    "coarse" : 0,
+    "fine" : -0.035
+  } ]
+}, {
+  "name" : "Tinker Bell",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 300,
+      "sustain" : 0.55,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 14000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.45,
+    "coarse" : 9,
+    "fine" : 0.42
+  }, {
+    "shape" : "SIN",
+    "level" : 0.19,
+    "coarse" : 0,
+    "fine" : 0.12
+  }, {
+    "shape" : "SIN",
+    "level" : 0.14,
+    "coarse" : 0,
+    "fine" : -0.14
+  } ]
+}, {
+  "name" : "Agogo",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 16,
+      "dkMS" : 20,
+      "sustain" : 0.65,
+      "relMS" : 350
+    },
+    "low" : {
+      "hz" : 120.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 9000.0,
+      "reso" : 1.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "RND",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Steel Drums",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 120,
+      "sustain" : 0.71999997,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 8000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SIN",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.28,
+    "coarse" : 0,
+    "fine" : 0.017
+  } ]
+}, {
+  "name" : "Woodblock",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 4,
+      "dkMS" : 8,
+      "sustain" : 0.45,
+      "relMS" : 150
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 4.0
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.8,
+    "coarse" : 0,
+    "fine" : -0.052
+  }, {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "SQR",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Taiko Drum",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 4,
+      "dkMS" : 15,
+      "sustain" : 0.55,
+      "relMS" : 1000
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 1.0
+    },
+    "hi" : {
+      "hz" : 300.0,
+      "reso" : 10.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "RND",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "TRI",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Melodic Tom",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 8,
+      "dkMS" : 60,
+      "sustain" : 0.62,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 50.0,
+      "reso" : 2.0
+    },
+    "hi" : {
+      "hz" : 800.0,
+      "reso" : 8.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "TRI",
+    "level" : 0.42,
+    "coarse" : 0,
+    "fine" : 0.052
+  }, {
+    "shape" : "SIN",
+    "level" : 0.32,
+    "coarse" : 0,
+    "fine" : -0.052
+  } ]
+}, {
+  "name" : "Synth Drum",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 4,
+      "dkMS" : 30,
+      "sustain" : 0.59999996,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 80.0,
+      "reso" : 3.0
+    },
+    "hi" : {
+      "hz" : 2000.0,
+      "reso" : 6.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.75,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.48,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "SQR",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Reverse Cymbal",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 480,
+      "dkMS" : 600,
+      "sustain" : 0.0,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.2
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.5
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "RND",
+    "level" : 0.2,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Fret Noise",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 8,
+      "sustain" : 0.25,
+      "relMS" : 100
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 5.0
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "RND",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Breath Noise",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 15,
+      "sustain" : 0.35,
+      "relMS" : 300
+    },
+    "low" : {
+      "hz" : 400.0,
+      "reso" : 6.0
+    },
+    "hi" : {
+      "hz" : 5000.0,
+      "reso" : 1.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "RND",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : 0.069
+  }, {
+    "shape" : "RND",
+    "level" : 0.22,
+    "coarse" : 0,
+    "fine" : -0.069
+  } ]
+}, {
+  "name" : "Sea Shore",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 240,
+      "dkMS" : 400,
+      "sustain" : 0.65,
+      "relMS" : 1500
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 14000.0,
+      "reso" : 0.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.55,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "RND",
+    "level" : 0.35,
+    "coarse" : 0,
+    "fine" : 0.086
+  }, {
+    "shape" : "RND",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : -0.087
+  } ]
+}, {
+  "name" : "Bird Tweet",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 50,
+      "sustain" : 0.55,
+      "relMS" : 200
+    },
+    "low" : {
+      "hz" : 20.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : -0.035
+  }, {
+    "shape" : "SIN",
+    "level" : 0.25,
+    "coarse" : 0,
+    "fine" : 0.104
+  }, {
+    "shape" : "SIN",
+    "level" : 0.18,
+    "coarse" : 0,
+    "fine" : -0.104
+  } ]
+}, {
+  "name" : "Telephone",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 24,
+      "dkMS" : 50,
+      "sustain" : 0.65,
+      "relMS" : 350
+    },
+    "low" : {
+      "hz" : 200.0,
+      "reso" : 6.0
+    },
+    "hi" : {
+      "hz" : 2500.0,
+      "reso" : 5.0
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "SQR",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.035
+  }, {
+    "shape" : "SQR",
+    "level" : 0.4,
+    "coarse" : 0,
+    "fine" : 0.138
+  }, {
+    "shape" : "TRI",
+    "level" : 0.3,
+    "coarse" : 0,
+    "fine" : -0.139
+  } ]
+}, {
+  "name" : "Helicopter",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 10,
+      "sustain" : 0.45,
+      "relMS" : 500
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.8
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.85,
+    "coarse" : 0,
+    "fine" : -0.017
+  }, {
+    "shape" : "RND",
+    "level" : 0.6,
+    "coarse" : 0,
+    "fine" : 0.172
+  }, {
+    "shape" : "RND",
+    "level" : 0.45,
+    "coarse" : 0,
+    "fine" : -0.174
+  } ]
+}, {
+  "name" : "Applause",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 12,
+      "dkMS" : 150,
+      "sustain" : 0.25,
+      "relMS" : 1200
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.4
+    },
+    "hi" : {
+      "hz" : 10000.0,
+      "reso" : 0.7
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.7,
+    "coarse" : 0,
+    "fine" : 0.0
+  }, {
+    "shape" : "RND",
+    "level" : 0.5,
+    "coarse" : 0,
+    "fine" : 0.08
+  }, {
+    "shape" : "RND",
+    "level" : 0.39,
+    "coarse" : 0,
+    "fine" : -0.099999994
+  } ]
+}, {
+  "name" : "Gunshot",
+  "kernal" : {
+    "gain" : {
+      "preamp" : 1.0,
+      "gain" : 0.5,
+      "pan" : 0.5,
+      "width" : 1.0
+    },
+    "env" : {
+      "atkMS" : 1,
+      "dkMS" : 205,
+      "sustain" : 0.16,
+      "relMS" : 502
+    },
+    "low" : {
+      "hz" : 10.0,
+      "reso" : 0.3
+    },
+    "hi" : {
+      "hz" : 12000.0,
+      "reso" : 0.6
+    }
+  },
+  "type" : "Wav",
+  "custom" : [ {
+    "shape" : "RND",
+    "level" : 0.78999996,
+    "coarse" : 0,
+    "fine" : -0.04
+  }, {
+    "shape" : "RND",
+    "level" : 0.65999997,
+    "coarse" : 0,
+    "fine" : 0.12
+  }, {
+    "shape" : "RND",
+    "level" : 0.58,
+    "coarse" : 0,
+    "fine" : -0.14
+  } ]
+} ]

@@ -20,6 +20,7 @@ public class AirOnG extends SmashHit {
 	@Override
 	public void startup() {
 		super.startup();
+		
 		chords.setFile("AirOnG");
 		chords.getClock().setLength(12);
 		chords.getClock().writeTempo(90);

@@ -1,6 +1,9 @@
 # Setlist
 Live material for the JudahZone project
 
+SampleRate: 48k
+
+
 ### Convolution
 
 All Impulse Responses come from (https://github.com/orodamaral/Speaker-Cabinets-IRs/), cheers!
@@ -22,8 +25,12 @@ All Impulse Responses come from (https://github.com/orodamaral/Speaker-Cabinets-
 |                |                                                               |
 
 
+### Kits
 
-https://freesound.org/people/knufds/sounds/345737/
+BeatBuddy: author: Alistair Baty license: GPL  (Hydrogen drumkit)  
+Sunset:  License: Public Domain  
+Classic-808: license: GPL  
+...  
 
 ### Midi
 
