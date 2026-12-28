@@ -2,7 +2,6 @@
 {artist: ABBA}
 {key: Cm}
 {time: 4/4}
-https://musescore.com/serashara/scores/4426911
 
 {x_zone_loop}
 {soi}

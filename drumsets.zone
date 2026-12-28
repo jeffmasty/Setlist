@@ -1,274 +1,6 @@
 {
   "kits" : [ {
     "program" : {
-      "idx" : 16,
-      "name" : "Noise"
-    },
-    "choke" : false,
-    "drums" : [ {
-      "type" : "Kick",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 5,
-      "dkMs" : 30,
-      "sync" : false,
-      "hz" : 36.0,
-      "lowCut" : {
-        "hz" : 45.0,
-        "reso" : 9.0
-      },
-      "mid" : {
-        "hz" : 55.0,
-        "dB" : 0.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 180.0,
-        "reso" : 6.0
-      },
-      "roomPct" : 0,
-      "custom" : {
-        "Noise" : "BROWN",
-        "Tone" : 1.0,
-        "Bend" : -6,
-        "Strike" : 0.65
-      }
-    }, {
-      "type" : "Stick",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 9,
-      "dkMs" : 21,
-      "sync" : false,
-      "hz" : 500.0,
-      "lowCut" : {
-        "hz" : 150.0,
-        "reso" : 1.0
-      },
-      "mid" : {
-        "hz" : 500.0,
-        "dB" : 0.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 6666.0,
-        "reso" : 1.0
-      },
-      "roomPct" : 5,
-      "custom" : {
-        "Noise" : "VELVET",
-        "Bend" : 6,
-        "Strike" : 0.33
-      }
-    }, {
-      "type" : "Snare",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 8,
-      "dkMs" : 25,
-      "sync" : false,
-      "hz" : 391.0,
-      "lowCut" : {
-        "hz" : 180.0,
-        "reso" : 6.0
-      },
-      "mid" : {
-        "hz" : 391.0,
-        "dB" : 0.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 10000.0,
-        "reso" : 6.0
-      },
-      "roomPct" : 0,
-      "custom" : {
-        "Rattle" : 0.2,
-        "Noise" : "WHITE",
-        "Mix" : 0.45,
-        "Colour" : 100
-      }
-    }, {
-      "type" : "Clap",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 23,
-      "dkMs" : 205,
-      "sync" : false,
-      "hz" : 880.0,
-      "lowCut" : {
-        "hz" : 400.0,
-        "reso" : 0.0
-      },
-      "mid" : {
-        "hz" : 2600.0,
-        "dB" : 9.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 6666.0,
-        "reso" : 9.0
-      },
-      "roomPct" : 95,
-      "custom" : {
-        "Noise" : "WHITE",
-        "Shimmer" : 30,
-        "Colour" : 0.5
-      }
-    }, {
-      "type" : "CHat",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 15,
-      "dkMs" : 201,
-      "sync" : false,
-      "hz" : 1500.0,
-      "lowCut" : {
-        "hz" : 2000.0,
-        "reso" : 6.0
-      },
-      "mid" : {
-        "hz" : 3278.0,
-        "dB" : 9.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 12500.0,
-        "reso" : 9.0
-      },
-      "roomPct" : 0,
-      "custom" : {
-        "Noise" : "WHITE",
-        "Shimmer" : 0.5,
-        "Bright" : 0.7,
-        "Wobble" : 0.3
-      }
-    }, {
-      "type" : "OHat",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 15,
-      "dkMs" : 169,
-      "sync" : false,
-      "hz" : 4000.0,
-      "lowCut" : {
-        "hz" : 2100.0,
-        "reso" : 3.0
-      },
-      "mid" : {
-        "hz" : 4421.576,
-        "dB" : 9.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 16000.0,
-        "reso" : 6.0
-      },
-      "roomPct" : 0,
-      "custom" : {
-        "Noise" : "VELVET",
-        "Shimmer" : 30,
-        "Density" : 0.5,
-        "Wobble" : 0.2
-      }
-    }, {
-      "type" : "Ride",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 30,
-      "dkMs" : 639,
-      "sync" : false,
-      "hz" : 1100.0,
-      "lowCut" : {
-        "hz" : 1100.0,
-        "reso" : 6.0
-      },
-      "mid" : {
-        "hz" : 3006.1748,
-        "dB" : 0.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 16000.0,
-        "reso" : 1.0
-      },
-      "roomPct" : 5,
-      "custom" : {
-        "Noise" : "PINK",
-        "Shimmer" : 0.25,
-        "Atonal" : 0.48
-      }
-    }, {
-      "type" : "Bongo",
-      "reg" : "Noise",
-      "gain" : {
-        "preamp" : 0.25,
-        "gain" : 0.5,
-        "pan" : 0.5,
-        "width" : 1.0
-      },
-      "atkMs" : 15,
-      "dkMs" : 204,
-      "sync" : false,
-      "hz" : 440.0,
-      "lowCut" : {
-        "hz" : 180.0,
-        "reso" : 9.0
-      },
-      "mid" : {
-        "hz" : 296.91833,
-        "dB" : 0.0,
-        "bandwidth" : 0.5
-      },
-      "hiCut" : {
-        "hz" : 2000.0,
-        "reso" : 3.0
-      },
-      "roomPct" : 0,
-      "custom" : {
-        "Noise" : "VELVET",
-        "Bend" : -2,
-        "Strike" : 0.58,
-        "Membrane" : "Wood"
-      }
-    } ]
-  }, {
-    "program" : {
       "idx" : 24,
       "name" : "FM"
     },
@@ -1513,7 +1245,7 @@
     } ]
   }, {
     "program" : {
-      "idx" : 4,
+      "idx" : 41,
       "name" : "Brushes"
     },
     "choke" : true,
@@ -3780,6 +3512,265 @@
         "Burst" : 20,
         "Dampen" : 0.1,
         "Colour" : "BROWN"
+      }
+    } ]
+  }, {
+    "program" : {
+      "idx" : 16,
+      "name" : "Noise"
+    },
+    "choke" : false,
+    "drums" : [ {
+      "type" : "Kick",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.96,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 5,
+      "dkMs" : 164,
+      "sync" : false,
+      "hz" : 36.708096,
+      "lowCut" : {
+        "hz" : 27.5,
+        "reso" : 12.719999
+      },
+      "mid" : {
+        "hz" : 40.44786,
+        "dB" : 10.079998,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 180.0,
+        "reso" : 9.84
+      },
+      "roomPct" : 0,
+      "custom" : {
+        "Tone" : 1.0,
+        "Bend" : -6,
+        "Strike" : 0.65
+      }
+    }, {
+      "type" : "Stick",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 9,
+      "dkMs" : 21,
+      "sync" : false,
+      "hz" : 500.0,
+      "lowCut" : {
+        "hz" : 150.0,
+        "reso" : 1.0
+      },
+      "mid" : {
+        "hz" : 500.0,
+        "dB" : 0.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 6666.0,
+        "reso" : 1.0
+      },
+      "roomPct" : 5,
+      "custom" : {
+        "Bend" : 6,
+        "Strike" : 0.33
+      }
+    }, {
+      "type" : "Snare",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 8,
+      "dkMs" : 25,
+      "sync" : false,
+      "hz" : 391.0,
+      "lowCut" : {
+        "hz" : 180.0,
+        "reso" : 6.0
+      },
+      "mid" : {
+        "hz" : 391.0,
+        "dB" : 0.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 10000.0,
+        "reso" : 6.0
+      },
+      "roomPct" : 0,
+      "custom" : {
+        "Rattle" : 0.2,
+        "Mix" : 0.45
+      }
+    }, {
+      "type" : "Clap",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 23,
+      "dkMs" : 205,
+      "sync" : false,
+      "hz" : 880.0,
+      "lowCut" : {
+        "hz" : 400.0,
+        "reso" : 0.0
+      },
+      "mid" : {
+        "hz" : 2600.0,
+        "dB" : 9.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 6666.0,
+        "reso" : 9.0
+      },
+      "roomPct" : 95,
+      "custom" : {
+        "Shimmer" : 30,
+        "Colour" : 0.5
+      }
+    }, {
+      "type" : "CHat",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 15,
+      "dkMs" : 201,
+      "sync" : false,
+      "hz" : 1500.0,
+      "lowCut" : {
+        "hz" : 2000.0,
+        "reso" : 6.0
+      },
+      "mid" : {
+        "hz" : 3278.0,
+        "dB" : 9.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 12500.0,
+        "reso" : 9.0
+      },
+      "roomPct" : 0,
+      "custom" : {
+        "Shimmer" : 0.5,
+        "Bright" : 0.7,
+        "Wobble" : 0.3
+      }
+    }, {
+      "type" : "OHat",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 15,
+      "dkMs" : 169,
+      "sync" : false,
+      "hz" : 4000.0,
+      "lowCut" : {
+        "hz" : 2100.0,
+        "reso" : 3.0
+      },
+      "mid" : {
+        "hz" : 4421.576,
+        "dB" : 9.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 16000.0,
+        "reso" : 6.0
+      },
+      "roomPct" : 0,
+      "custom" : {
+        "Shimmer" : 30,
+        "Density" : 0.5,
+        "Wobble" : 0.2
+      }
+    }, {
+      "type" : "Ride",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.29,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 30,
+      "dkMs" : 639,
+      "sync" : false,
+      "hz" : 1100.0,
+      "lowCut" : {
+        "hz" : 1100.0,
+        "reso" : 6.0
+      },
+      "mid" : {
+        "hz" : 3006.1748,
+        "dB" : 0.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 16000.0,
+        "reso" : 1.0
+      },
+      "roomPct" : 5,
+      "custom" : {
+        "Shimmer" : 0.25,
+        "Atonal" : 0.48
+      }
+    }, {
+      "type" : "Bongo",
+      "reg" : "Noise",
+      "gain" : {
+        "preamp" : 0.25,
+        "gain" : 0.5,
+        "pan" : 0.5,
+        "width" : 1.0
+      },
+      "atkMs" : 15,
+      "dkMs" : 204,
+      "sync" : false,
+      "hz" : 440.0,
+      "lowCut" : {
+        "hz" : 180.0,
+        "reso" : 9.0
+      },
+      "mid" : {
+        "hz" : 296.91833,
+        "dB" : 0.0,
+        "bandwidth" : 0.5
+      },
+      "hiCut" : {
+        "hz" : 2000.0,
+        "reso" : 3.0
+      },
+      "roomPct" : 0,
+      "custom" : {
+        "Bend" : -2,
+        "Strike" : 0.58,
+        "Membrane" : "Wood"
       }
     } ]
   }, {

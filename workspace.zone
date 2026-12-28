@@ -1,0 +1,24 @@
+{
+  "dawHome" : "/home/judah/Setlist",
+  "channels" : "/home/judah/Setlist/channel.zone",
+  "user" : {
+    "artist" : "Yo Mama",
+    "url" : "https://manitoubarrels.com"
+  },
+  "presets" : {
+    "fx" : "/home/judah/Setlist/presets.zone",
+    "synth" : "/home/judah/Setlist/taco.sauce",
+    "drums" : "/home/judah/Setlist/drumsets.zone"
+  },
+  "audio" : {
+    "kits" : "/home/judah/Setlist/kits",
+    "samples" : "/home/judah/Setlist/samples",
+    "loops" : "/home/judah/Setlist/loops",
+    "ir" : "/home/judah/Setlist/ir"
+  },
+  "music" : {
+    "chords" : "/home/judah/Setlist/chords",
+    "sheets" : "/home/judah/Setlist/sheets",
+    "library" : "/home/judah/tracks"
+  }
+}
